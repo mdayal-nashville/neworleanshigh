@@ -1,5 +1,5 @@
 {
-  "_about": "Freely licensed photos from Wikimedia Commons, by listing. scripts/fetch_photos.py checks each file's license (public domain, CC0, CC BY or CC BY-SA only), downloads it at build time and fills in the credit. Never add photos from other sites, venue websites or social media. Use 'credit' only to correct an author line Commons gets wrong.",
+  "_about": "Freely licensed photos from Wikimedia Commons, by listing. scripts/fetch_photos.py checks each file's license (public domain, CC0, CC BY or CC BY-SA only), downloads it at build time and fills in the credit. Never add photos from other sites, venue websites or social media. Use 'credit' only to correct an author line Commons gets wrong. Skip photos where a billboard, artwork, sculpture or recognizable person is the main subject.",
   "viewpoints": {
     "crescent-park-piety-wharf": {
       "file": "File:Crescent Park Upper Bridge New Orleans 12.jpg",
@@ -52,10 +52,6 @@
     "bankplus-tower": {
       "file": "File:BankPlus Tower - 909 Poydras (55152085510).jpg",
       "alt": "BankPlus Tower at 909 Poydras Street"
-    },
-    "sheraton-new-orleans": {
-      "file": "File:Canal St NOLA CBD Sept 2009 Sheraton Bug.JPG",
-      "alt": "The Sheraton New Orleans tower on Canal Street"
     },
     "new-orleans-marriott": {
       "file": "File:Vxla-us-la-neworleans-frenchquarter-hotel-marriott.jpg",
