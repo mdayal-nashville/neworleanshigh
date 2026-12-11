@@ -1,0 +1,221 @@
+[
+  {
+    "name": "Fairmont New Orleans",
+    "slug": "fairmont-new-orleans",
+    "neighborhood": "CBD",
+    "rooftop_name": "Bleu Perdu and Third Measure (31st floor, with a guests-only pool)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": null,
+    "access_note": "Opened November 2, 2026; the rooftop pool and lounges were scheduled for early December. The pool is for hotel guests.",
+    "website": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans.html",
+    "sources": [
+      "https://www.hotel-online.com/news/atop-historic-bank-building-fairmont-new-orleans-seeks-to-recreate-feel-of-oil-boom-era",
+      "https://www.luxurytraveladvisor.com/hotels/fairmont-new-orleans-returns-city-fairmonts-100th-hotel"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Four Seasons Hotel New Orleans",
+    "slug": "four-seasons-new-orleans",
+    "neighborhood": "CBD",
+    "rooftop_name": "Vue Orleans observation deck on the 33rd and 34th floors (separate paid ticket), plus a fifth-floor pool deck",
+    "rooftop_type": "observation deck and pool",
+    "open_to_public": null,
+    "access_note": "The fifth-floor saltwater pool is for hotel guests, per The Rooftop Guide. Vue Orleans is a separately ticketed attraction anyone can visit.",
+    "website": null,
+    "sources": [
+      "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html",
+      "https://www.aaa.com/tripcanvas/attraction/vue-orleans-observation-deck-VA113906"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Virgin Hotels New Orleans",
+    "slug": "virgin-hotels-new-orleans",
+    "neighborhood": "Warehouse District",
+    "rooftop_name": "The Pool Club and Dreamboat (13th floor)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "Non-guests 21 and over can use the bar and buy a pool day pass. You must be 21 to book a room.",
+    "website": "https://virginhotels.com/new-orleans/",
+    "sources": [
+      "https://virginhotels.com/new-orleans/the-hotel/faqs/",
+      "https://virginhotels.com/new-orleans/eat-drink/the-pool-club-1/"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Troubadour Hotel",
+    "slug": "the-troubadour",
+    "neighborhood": "CBD",
+    "rooftop_name": "Ingénue (17th floor)",
+    "rooftop_type": "bar",
+    "open_to_public": true,
+    "access_note": null,
+    "website": null,
+    "sources": [
+      "https://www.neworleans.com/listing/the-troubadour/30060/",
+      "https://therooftopguide.com/rooftop-bars-in-new-orleans/ingenue.html"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Pontchartrain Hotel",
+    "slug": "the-pontchartrain-hotel",
+    "neighborhood": "Garden District",
+    "rooftop_name": "Hot Tin (11th floor)",
+    "rooftop_type": "bar",
+    "open_to_public": true,
+    "access_note": "Hot Tin is 21 and over, first come, first served.",
+    "website": "https://thepontchartrainhotel.com",
+    "sources": [
+      "https://thepontchartrainhotel.com/hot",
+      "https://www.frommers.com/destinations/new-orleans/hotels/pontchartrain-hotel"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Westin New Orleans",
+    "slug": "the-westin-new-orleans",
+    "neighborhood": "French Quarter",
+    "rooftop_name": "Observatory Eleven (11th-floor glassed-in lounge)",
+    "rooftop_type": "lounge",
+    "open_to_public": true,
+    "access_note": null,
+    "website": "https://www.marriott.com/en-us/hotels/msywi-the-westin-new-orleans/overview/",
+    "sources": [
+      "https://www.hospitalitynet.org/announcement/41004341.html"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Barnett",
+    "slug": "the-barnett",
+    "neighborhood": "Warehouse District",
+    "rooftop_name": "High Five (9th floor, with a heated pool)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "The building was the Ace Hotel New Orleans; non-guests buy pool access through ResortPass.",
+    "website": "https://www.hyatt.com/en-US/hotel/louisiana/the-barnett/msyjd",
+    "sources": [
+      "https://www.axios.com/local/new-orleans/2025/05/22/hotel-pools-day-pass-drop-in-new-orleans",
+      "https://www.resortpass.com/hotels/high-five-pool-and-rooftop-bar?date=05-25-2025"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "NOPSI Hotel",
+    "slug": "nopsi-hotel",
+    "neighborhood": "CBD",
+    "rooftop_name": "Above the Grid (9th floor, with a pool)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": null,
+    "website": "https://www.nopsihotel.com",
+    "sources": [
+      "https://www.nopsihotel.com/our-hotel/amenities/rooftop-pool",
+      "https://www.resortpass.com/hotels/nopsi-hotel?url=nopsi-hotel"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Higgins Hotel",
+    "slug": "the-higgins-hotel",
+    "neighborhood": "Warehouse District",
+    "rooftop_name": "Rosie's on the Roof (9th floor)",
+    "rooftop_type": "bar",
+    "open_to_public": true,
+    "access_note": null,
+    "website": "https://higginshotelnola.com",
+    "sources": [
+      "https://higginshotelnola.com/new-orleans-restaurants/rosies-on-the-roof"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Omni Royal Orleans",
+    "slug": "omni-royal-orleans",
+    "neighborhood": "French Quarter",
+    "rooftop_name": "La Riviera (rooftop pool and bar)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "Guest-room renovations continue into early 2027, per reports on the rooftop reopening.",
+    "website": "https://www.omnihotels.com/hotels/new-orleans-royal-orleans",
+    "sources": [
+      "https://deeparrival.com/news/omni-royal-orleans-la-riviera-rooftop-july-2026/",
+      "https://rggc.com/?p=9731"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Hotel Perle",
+    "slug": "hotel-perle",
+    "neighborhood": "Warehouse District",
+    "rooftop_name": "Charles & Julia (rooftop terrace)",
+    "rooftop_type": "bar",
+    "open_to_public": true,
+    "access_note": "An all-suite hotel.",
+    "website": null,
+    "sources": [
+      "https://wineindustryadvisor.com/2026/06/09/charles-julia-now-open-at-hotel-perle-in-new-orleans/"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Roosevelt New Orleans",
+    "slug": "the-roosevelt-new-orleans",
+    "neighborhood": "CBD",
+    "rooftop_name": "4th-floor rooftop pool",
+    "rooftop_type": "pool",
+    "open_to_public": true,
+    "access_note": "Seasonal; non-guests buy day passes through ResortPass.",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
+      "https://www.therooftopguide.com/rooftop-bars-in-new-orleans/the-roosevelt-new-orleans.html"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Hotel Monteleone",
+    "slug": "hotel-monteleone",
+    "neighborhood": "French Quarter",
+    "rooftop_name": "Heated rooftop pool and Acqua Bella poolside bar",
+    "rooftop_type": "pool",
+    "open_to_public": true,
+    "access_note": "Non-guests buy day passes through ResortPass.",
+    "website": null,
+    "sources": [
+      "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Windsor Court",
+    "slug": "the-windsor-court",
+    "neighborhood": "CBD",
+    "rooftop_name": "65-foot saltwater pool",
+    "rooftop_type": "pool",
+    "open_to_public": true,
+    "access_note": "Non-guests buy day passes through ResortPass.",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Le Méridien New Orleans",
+    "slug": "le-meridien-new-orleans",
+    "neighborhood": "CBD",
+    "rooftop_name": "Rooftop pool with cabanas",
+    "rooftop_type": "pool",
+    "open_to_public": true,
+    "access_note": "Non-guests buy day passes through ResortPass.",
+    "website": null,
+    "sources": [
+      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop"
+    ],
+    "last_verified": "2026-12-11"
+  }
+]
