@@ -1,0 +1,349 @@
+[
+  {
+    "name": "Hancock Whitney Center",
+    "slug": "hancock-whitney-center",
+    "tenure": "office",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "701 Poydras St",
+    "floors": 51,
+    "height_ft": 697,
+    "year_completed": 1972,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "The city's and the state's tallest building since 1972. It was called One Shell Square until 2018.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
+      "https://en.wikipedia.com/wiki/List_of_tallest_buildings_in_Louisiana"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Place St. Charles",
+    "slug": "place-st-charles",
+    "tenure": "office",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 53,
+    "height_ft": 648,
+    "year_completed": 1985,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "It has more floors than any other building in New Orleans, two more than the taller Hancock Whitney Center. Earlier names include Bank One Center and First NBC Center.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Plaza Tower",
+    "slug": "plaza-tower",
+    "tenure": "office",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 45,
+    "height_ft": 531,
+    "year_completed": 1968,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "The tallest tower of the 1960s has stood empty since 2002 because of mold and asbestos. Plans to redevelop it have been proposed but not carried out.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Energy Centre",
+    "slug": "energy-centre",
+    "tenure": "office",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 39,
+    "height_ft": 530,
+    "year_completed": 1984,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "An oil-boom office tower, one of 17 of the city's 40 tallest buildings finished during the late-1970s and early-1980s boom.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "BankPlus Tower",
+    "slug": "bankplus-tower",
+    "tenure": "office",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "909 Poydras St",
+    "floors": 36,
+    "height_ft": 481,
+    "year_completed": 1987,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Formerly the First Bank and Trust Tower and 909 Poydras Tower.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Sheraton New Orleans",
+    "slug": "sheraton-new-orleans",
+    "tenure": "hotel",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "500 Canal St",
+    "floors": 47,
+    "height_ft": 479,
+    "year_completed": 1982,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "The tallest building in the city used only as a hotel.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
+      "https://www.worldatlas.com/articles/the-tallest-buildings-in-new-orleans.html"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "New Orleans Marriott",
+    "slug": "new-orleans-marriott",
+    "tenure": "hotel",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 42,
+    "height_ft": 449,
+    "year_completed": 1972,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "The tallest building on the downriver side of Canal Street.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
+      "https://www.wikipedia.org/wiki/List_of_tallest_buildings_in_Louisiana"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "400 Poydras Tower",
+    "slug": "400-poydras-tower",
+    "tenure": "office",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "400 Poydras St",
+    "floors": 32,
+    "height_ft": 442,
+    "year_completed": 1983,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Also called Texaco Center.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "One Canal Place",
+    "slug": "one-canal-place",
+    "tenure": "office",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 32,
+    "height_ft": 440,
+    "year_completed": 1979,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "Offices above shops at the foot of Canal Street; it shares a garage with the Westin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "1010 Common",
+    "slug": "1010-common",
+    "tenure": "mixed",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "1010 Common St",
+    "floors": 31,
+    "height_ft": 438,
+    "year_completed": 1970,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "The former Bank of New Orleans tower, designed by Skidmore, Owings & Merrill. Fairmont New Orleans opened in part of it in November 2026, with a rooftop pool and lounges on the 31st floor.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
+      "https://lodgingmagazine.com/fairmont-announces-opening-of-its-100th-hotel/",
+      "https://www.hotel-online.com/news/atop-historic-bank-building-fairmont-new-orleans-seeks-to-recreate-feel-of-oil-boom-era"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Four Seasons Hotel and Private Residences",
+    "slug": "four-seasons-hotel-and-private-residences",
+    "tenure": "mixed",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "2 Canal St",
+    "floors": 33,
+    "height_ft": 407,
+    "year_completed": 1967,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "The former World Trade Center, closed in 2011 and converted between 2018 and 2021 into a hotel with private residences. The Vue Orleans observation deck is on top.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
+      "https://www.aaa.com/tripcanvas/attraction/vue-orleans-observation-deck-VA113906"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "225 Baronne Street",
+    "slug": "225-baronne-street",
+    "tenure": "mixed",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "225 Baronne St",
+    "floors": 29,
+    "height_ft": 362,
+    "year_completed": 1965,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "An office tower converted to apartments and a hotel between 2013 and 2015.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Odeon at South Market",
+    "slug": "the-odeon-at-south-market",
+    "tenure": "residential",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 29,
+    "height_ft": 341,
+    "year_completed": 2020,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "An apartment tower and the tallest new building of the 2020s so far.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "National American Bank Building",
+    "slug": "national-american-bank-building",
+    "tenure": "residential",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "200 Carondelet St",
+    "floors": 23,
+    "height_ft": 330,
+    "year_completed": 1929,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "A 1929 office tower converted to homes after Hurricane Katrina; the conversion finished in 2008.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "930 Poydras",
+    "slug": "930-poydras",
+    "tenure": "residential",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": "930 Poydras St",
+    "floors": 21,
+    "height_ft": 242,
+    "year_completed": 2010,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "An apartment tower and the tallest building finished in the city in the 2010s.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Louisiana"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "One River Place",
+    "slug": "one-river-place",
+    "tenure": "residential",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 15,
+    "height_ft": 230,
+    "year_completed": 1995,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "A residential tower.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Standard at South Market",
+    "slug": "the-standard-at-south-market",
+    "tenure": "residential",
+    "status": "completed",
+    "neighborhood": "Downtown",
+    "address": null,
+    "floors": 15,
+    "height_ft": 203,
+    "year_completed": 2018,
+    "units": null,
+    "developer": null,
+    "amenities": [],
+    "price_note": null,
+    "summary": "An apartment building in the South Market District.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+    ],
+    "last_verified": "2026-12-11"
+  }
+]

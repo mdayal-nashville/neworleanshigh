@@ -1,0 +1,28 @@
+{
+  "nye_2026": {
+    "date": "2026-12-31",
+    "day_of_week": "Thursday",
+    "rings_in": 2027,
+    "event_name": "New Year's Eve on the riverfront",
+    "host": "French Quarter Festivals, Inc., with New Orleans & Company",
+    "location": "Goldring Woldenberg Riverfront Park, on the river at the French Quarter",
+    "time": "9 p.m. to midnight",
+    "headliner": "Cupid (of the \"Cupid Shuffle\") with the Dance Party Express",
+    "admission": "Free",
+    "fireworks": "The Crescent City Countdown fireworks over the Mississippi at midnight",
+    "sugar_bowl": "The 93rd Allstate Sugar Bowl, a College Football Playoff semifinal, is January 15, 2027, at Caesars Superdome",
+    "sources": [
+      "https://www.neworleans.com/articles/post/celebrate-the-holidays-new-orleans-style-with-100-hotel-deals-rveillon-dining-nye-fireworks/",
+      "https://www.neworleans.com/events/holidays-seasonal/new-years-eve/"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  "mardi_gras_2027": {
+    "date": "2027-02-09",
+    "season_starts": "2027-01-06",
+    "sources": [
+      "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/future-mardi-gras-dates"
+    ],
+    "last_verified": "2026-12-11"
+  }
+}

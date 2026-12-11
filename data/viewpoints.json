@@ -1,0 +1,84 @@
+[
+  {
+    "name": "Crescent Park and Piety Wharf",
+    "slug": "crescent-park-piety-wharf",
+    "neighborhood": "Bywater / Marigny riverfront",
+    "address_or_location": "1.4-mile riverfront park from the French Market area to Bywater; enter at the Piety Street arch bridge or near Elysian Fields",
+    "what_you_see": "The downtown skyline up the river, working tugboats and ships, and Algiers Point across the water",
+    "best_time": "Dusk",
+    "access_notes": "Free. Closed to motor vehicles. The rusted arch bridge over the railroad tracks at Piety Street is itself a raised lookout. Posted hours differ between sources, so check before an early or late visit.",
+    "fee": null,
+    "summary": "Often named the best free skyline view in town. Walk out to the end of Piety Wharf for downtown framed by the river.",
+    "sources": [
+      "https://www.nationalgeographic.com/travel/article/beyond-the-quarter-the-perfect-day-in-new-orleans",
+      "https://www.neworleans.com/things-to-do/fifty-free-things",
+      "https://onlyinyourstate.com/nature/louisiana/crescent-park-views-nola"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Algiers Point levee",
+    "slug": "algiers-point-levee",
+    "neighborhood": "Algiers Point (West Bank)",
+    "address_or_location": "The levee top at Algiers Point, across the Mississippi from the French Quarter; the ferry lands here",
+    "what_you_see": "The whole downtown and French Quarter skyline from across the river",
+    "best_time": "Sunrise, and after dark when the towers light up",
+    "access_notes": "Take the Canal Street ferry over. New Orleans & Company suggests getting up early to watch the sunrise from the levee.",
+    "fee": "Free on the levee; the ferry is $2 each way",
+    "summary": "Seeing the city from the other bank is the classic skyline view, and the short ferry ride gets you there.",
+    "sources": [
+      "https://www.neworleans.com/things-to-do/fifty-free-things",
+      "https://NewOrleans.com/plan/neighborhoods/algiers/",
+      "https://locationscout.net/usa/15818-view-of-new-orleans-downtown-from-algiers-point"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Canal Street to Algiers Point ferry",
+    "slug": "canal-street-algiers-ferry",
+    "neighborhood": "CBD (foot of Canal Street)",
+    "address_or_location": "Canal Street Ferry Terminal at the foot of Canal Street, next to the Aquarium of the Americas",
+    "what_you_see": "The skyline and the French Quarter from the middle of the Mississippi",
+    "best_time": "Late afternoon into dusk",
+    "access_notes": "Pedestrians and bikes only. Pay with exact change or the RTA Le Pass app. Last boats run later on Fridays and Saturdays; check the RTA schedule, since service has been suspended at times for terminal construction in 2026.",
+    "fee": "$2 each way",
+    "summary": "The cheapest river cruise in town. New Orleans & Company calls the views from mid-river some of the best in the city.",
+    "sources": [
+      "https://neworleans.com/plan/transportation/algiers-ferry/",
+      "https://www.norta.com/news-list/new-orleans-rta-announces-temporary-suspension-of-algiers-canal-street-ferry-service-due-to-algiers"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Woldenberg Riverfront Park",
+    "slug": "woldenberg-riverfront-park",
+    "neighborhood": "French Quarter",
+    "address_or_location": "Riverfront green space along the edge of the French Quarter",
+    "what_you_see": "The Mississippi and the boats on it, steps from the French Quarter",
+    "best_time": "Sunset; New Year's Eve for the fireworks",
+    "access_notes": "Free and open to the public. The city's free New Year's Eve concert and midnight fireworks happen here.",
+    "fee": null,
+    "summary": "The French Quarter's front porch on the Mississippi, and the closest spot to the river fireworks on New Year's Eve.",
+    "sources": [
+      "https://www.neworleans.com/holiday/holiday-traditions/new-years-eve-in-new-orleans/",
+      "https://www.neworleans.com/events/holidays-seasonal/new-years-eve/"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Fly at Audubon Park",
+    "slug": "the-fly-audubon-park",
+    "neighborhood": "Uptown",
+    "address_or_location": "The riverside end of Audubon Park, Uptown",
+    "what_you_see": "Barges and ships rounding the river bend, with open lawn for picnics",
+    "best_time": "Late afternoon",
+    "access_notes": "Free. A river view more than a skyline view.",
+    "fee": null,
+    "summary": "Locals call this riverside stretch of Audubon Park \"The Fly.\" Come for the boats going by and a picnic, not the towers.",
+    "sources": [
+      "https://www.onlyinyourstate.com/experiences/louisiana/scenic-overlooks-nola",
+      "https://ww2.aaa.com/tripcanvas/article/best-views-in-new-orleans-CM1107"
+    ],
+    "last_verified": "2026-12-11"
+  }
+]

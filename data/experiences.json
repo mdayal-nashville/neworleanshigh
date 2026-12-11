@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Vue Orleans Observation Deck",
+    "slug": "vue-orleans-observation-deck",
+    "type": "observation deck",
+    "operator": "Vue Orleans",
+    "neighborhood_or_departure": "2 Canal St (top of the Four Seasons), New Orleans, LA 70130",
+    "price_note": "Standard tickets from about $26, combo tickets with a drink from about $32, and all-inclusive tickets with a 30-minute guided tour from about $37, on a Viator-powered listing in December 2026. Free cancellation up to 24 hours ahead.",
+    "platforms": [
+      "Viator"
+    ],
+    "summary": "Elevators with screens carry you to an indoor deck with exhibits on the 33rd floor, then up to an open-air deck and café on the 34th. It is the only 360-degree observation deck in the city. The outdoor deck can close in bad weather.",
+    "sources": [
+      "https://ww1.aaa.com/tripcanvas/thing-to-do/vue-orleans-observation-deck-entry-ticket-392479P3",
+      "https://www.aaa.com/tripcanvas/attraction/vue-orleans-observation-deck-VA113906",
+      "https://tiqets.com/en/new-orleans-attractions-c80162/tickets-for-vue-orleans-admission-p1065392"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Helicopter City Tour",
+    "slug": "helicopter-city-tour-heli-co",
+    "type": "helicopter tour",
+    "operator": "Heli Co. New Orleans",
+    "neighborhood_or_departure": "New Orleans Lakefront Airport, 6001 Stars and Stripes Blvd, New Orleans, LA 70126",
+    "price_note": "An 8-minute shared flight from about $125 per person on a Viator-powered listing in December 2026; private flights cost more. Free cancellation up to 24 hours ahead.",
+    "platforms": [
+      "Viator"
+    ],
+    "summary": "A short hop from the Lakefront Airport over the French Quarter, Jackson Square and the river, then back past City Park. Weight limits apply: 295 pounds per passenger and 575 pounds per group.",
+    "sources": [
+      "https://ww2.aaa.com/tripcanvas/thing-to-do/new-orleans-helicopter-city-tour-65635P17",
+      "https://www.expedia.com/things-to-do/new-orleans-helicopter-city-tour.a922317.activity-details",
+      "https://www.funex.com/tickets/noh-vi6/sms:+19493671900"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "City Lights Night Helicopter Tour",
+    "slug": "city-lights-night-helicopter-tour",
+    "type": "helicopter tour",
+    "operator": "Heli Co. New Orleans",
+    "neighborhood_or_departure": "New Orleans Lakefront Airport, 6001 Stars and Stripes Blvd, New Orleans, LA 70126",
+    "price_note": "Shared and private options; prices vary by group size, so check the booking page.",
+    "platforms": [
+      "Viator"
+    ],
+    "summary": "The same operator's after-dark flight past the lit-up Superdome, the CBD towers and the French Quarter. An extended 20-minute version adds Uptown, the Garden District and St. Charles Avenue.",
+    "sources": [
+      "https://www.aaa.com/tripcanvas/thing-to-do/new-orleans-city-lights-night-helicopter-tour-65635P21",
+      "https://activities.marriott.com/north-america/usa/louisiana/new-orleans/activities/new_orleans_city_lights_night_helicopter_tour-XBZB26"
+    ],
+    "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Steamboat Natchez Jazz Cruise",
+    "slug": "steamboat-natchez-jazz-cruise",
+    "type": "river cruise",
+    "operator": "New Orleans Steamboat Company",
+    "neighborhood_or_departure": "Toulouse Street Wharf, behind Jax Brewery, French Quarter",
+    "price_note": "Daytime and evening jazz cruises with or without a meal; the sightseeing-only fare has been listed from about $44 by day and $58 in the evening. Children under 6 ride free with a paying adult.",
+    "platforms": [
+      "Viator"
+    ],
+    "summary": "A two-hour trip on a paddlewheel steamboat with a live jazz band and the skyline sliding by. It isn't a high view, but it's a classic way to see the city's towers from the water.",
+    "sources": [
+      "https://www.steamboatnatchez.com/?p=366",
+      "https://www.steamboatnatchez.com/?p=314",
+      "https://www.expedia.com/things-to-do/a.a185920.activity-details",
+      "https://expedia.com/affiliate/N78GqzM",
+      "https://www.aaa.com/tripcanvas/thing-to-do/new-orleans-steamboat-natchez-jazz-cruise-3780STEAM"
+    ],
+    "last_verified": "2026-12-11"
+  }
+]
