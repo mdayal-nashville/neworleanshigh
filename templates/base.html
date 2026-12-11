@@ -22,6 +22,7 @@
 {% if config.ga4_id %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ config.ga4_id }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ config.ga4_id }}');</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~="sponsored"]');if(!a)return;var h=a.hostname.replace(/^www\./,'');var p=/stay22/.test(h)?'stay22':/getyourguide/.test(h)?'getyourguide':/viator/.test(h)?'viator':/resortpass/.test(h)?'resortpass':'sponsor';gtag('event','affiliate_click',{partner:p,link_domain:h,link_url:a.href,link_text:(a.textContent||'').trim().slice(0,100)});});</script>
 {% endif %}
 {% if config.ad_head_snippet %}
 {{ config.ad_head_snippet | safe }}
