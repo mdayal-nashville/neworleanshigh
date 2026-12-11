@@ -45,21 +45,6 @@
     "last_verified": "2026-12-11"
   },
   {
-    "name": "The Troubadour Hotel",
-    "slug": "the-troubadour",
-    "neighborhood": "CBD",
-    "rooftop_name": "Ingénue (17th floor)",
-    "rooftop_type": "bar",
-    "open_to_public": true,
-    "access_note": null,
-    "website": null,
-    "sources": [
-      "https://www.neworleans.com/listing/the-troubadour/30060/",
-      "https://therooftopguide.com/rooftop-bars-in-new-orleans/ingenue.html"
-    ],
-    "last_verified": "2026-12-11"
-  },
-  {
     "name": "The Pontchartrain Hotel",
     "slug": "the-pontchartrain-hotel",
     "neighborhood": "Garden District",

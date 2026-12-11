@@ -69,8 +69,8 @@
   {
     "name": "Ingénue",
     "slug": "ingenue-troubadour",
-    "status": "open",
-    "status_note": null,
+    "status": "unverified",
+    "status_note": "The Rooftop Guide listed Ingénue as closed in March 2026, while other listings still show it open. Hidden until we can confirm.",
     "type": "hotel rooftop bar",
     "host_building": "The Troubadour Hotel",
     "neighborhood": "CBD",
