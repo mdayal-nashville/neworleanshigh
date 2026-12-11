@@ -30,12 +30,11 @@ bash scripts/fetch_fonts.sh && python3 scripts/make_og.py
 python3 build.py && python3 scripts/check.py
 ```
 
-## Launch (not done yet)
+## Launch
 
-The site is built but not public. The launch steps are listed under "Status"
-in PLAYBOOK.md: GitHub repo and Pages, GoDaddy DNS for neworleanshigh.com,
-hello@ forwarding, a GA4 property, Search Console, and adding the domain to
-the Stay22 and GetYourGuide dashboards.
+Launched December 11, 2026 at https://neworleanshigh.com. What's connected
+(DNS, email forwarding, analytics, Search Console, affiliate accounts) is
+listed under "Status" in PLAYBOOK.md.
 
 ## Each week (your hour)
 
