@@ -45,6 +45,18 @@
 {% endfor %}
 {%- endmacro %}
 
+{% macro photo_credit(p) -%}
+<span class="photo-credit">Photo: <a href="{{ p.source }}" rel="noopener" target="_blank">{{ p.credit }}</a>{% if p.year %}, {{ p.year }}{% endif %}, {% if p.license_url %}<a href="{{ p.license_url }}" rel="license noopener" target="_blank">{{ p.license }}</a>{% else %}{{ p.license }}{% endif %}</span>
+{%- endmacro %}
+
+{% macro photo_img(p, eager=False) -%}
+<img class="photo" src="{{ url(p.src) }}" alt="{{ p.alt }}"{% if p.width %} width="{{ p.width }}" height="{{ p.height }}"{% endif %} {% if not eager %}loading="lazy" {% endif %}decoding="async">
+{%- endmacro %}
+
+{% macro photo_figure(p, cls="") -%}
+<figure class="photo-figure {{ cls }}">{{ photo_img(p) }}<figcaption>{{ photo_credit(p) }}</figcaption></figure>
+{%- endmacro %}
+
 {% macro floor_badge(n, word="floor") -%}
 {% if n %}<div class="floor"><b>{{ n }}</b><span>{{ word }}</span></div>{% else %}<div class="floor unknown"><b>{{ word | cap }} not confirmed</b></div>{% endif %}
 {%- endmacro %}
@@ -70,7 +82,8 @@
 
 {% macro tower_card(t) -%}
 <li class="card">
-  <div class="card-art">{{ tower_art(t) }}{{ floor_badge(t.floors, "floors") }}</div>
+  {% set p = photo("towers", t.slug) %}
+  <div class="card-art{{ ' has-photo' if p }}">{% if p %}{{ photo_img(p) }}{% else %}{{ tower_art(t) }}{% endif %}{{ floor_badge(t.floors, "floors") }}{% if p %}{{ photo_credit(p) }}{% endif %}</div>
   <div class="card-body">
     <h3><a href="{{ url('/high-rises/' ~ t.slug ~ '/') }}">{{ t.name }}</a></h3>
     <p class="where">{{ t.neighborhood }}{% if t.height_ft %}, {{ t.height_ft }} ft{% endif %}{% if t.year_completed %}, {{ "expected " if t.status != "completed" }}{{ t.year_completed }}{% endif %}</p>

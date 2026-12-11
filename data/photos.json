@@ -1,0 +1,97 @@
+{
+  "_about": "Freely licensed photos from Wikimedia Commons, by listing. scripts/fetch_photos.py checks each file's license (public domain, CC0, CC BY or CC BY-SA only), downloads it at build time and fills in the credit. Never add photos from other sites, venue websites or social media. Use 'credit' only to correct an author line Commons gets wrong.",
+  "viewpoints": {
+    "crescent-park-piety-wharf": {
+      "file": "File:Crescent Park Upper Bridge New Orleans 12.jpg",
+      "alt": "The New Orleans skyline beyond the wharf sheds at Crescent Park, seen from the Piety Street bridge"
+    },
+    "algiers-point-levee": {
+      "file": "File:Mississippi River Trail - Algiers Point, New Orleans.jpg",
+      "alt": "The downtown New Orleans skyline across the Mississippi from the levee path at Algiers Point"
+    },
+    "canal-street-algiers-ferry": {
+      "file": "File:Canal Street Algiers Point Ferry, New Orleans, 5 May 2016 - 05.jpg",
+      "alt": "The New Orleans skyline across the Mississippi, seen from the Canal Street ferry"
+    },
+    "woldenberg-riverfront-park": {
+      "file": "File:Woldenberg Park, New Orleans, 30 January 2020 - 01.jpg",
+      "alt": "The riverside walk at Woldenberg Park with the Mississippi and the Crescent City Connection bridge"
+    },
+    "the-fly-audubon-park": {
+      "file": "File:Mississippi River at Audubon Park Butterfly New Orleans March 2018 2.jpg",
+      "alt": "The Mississippi River from The Fly in Audubon Park"
+    }
+  },
+  "experiences": {
+    "vue-orleans-observation-deck": {
+      "file": "File:Four Seasons Hotel and Private Residences New Orleans (55151701096).jpg",
+      "alt": "The Four Seasons tower at the foot of Canal Street, home of the Vue Orleans observation deck"
+    },
+    "steamboat-natchez-jazz-cruise": {
+      "file": "File:Steamboat Natchez. New Orleans. (48759732042).jpg",
+      "alt": "The Steamboat Natchez paddlewheeler on the Mississippi at New Orleans"
+    }
+  },
+  "towers": {
+    "hancock-whitney-center": {
+      "file": "File:Hancock Whitney Center - former One Shell Square - New Orleans February 2026.jpg",
+      "alt": "Hancock Whitney Center, the tallest building in New Orleans"
+    },
+    "place-st-charles": {
+      "file": "File:CanalStDaltonAdlersPlaceStChas3Oct07.jpg",
+      "alt": "Place St. Charles rising behind historic buildings on Canal Street"
+    },
+    "plaza-tower": {
+      "file": "File:CBD11Oct07PlazaTower.jpg",
+      "alt": "Plaza Tower in the New Orleans Central Business District"
+    },
+    "energy-centre": {
+      "file": "File:2026-10-18-0002-jsm.jpg",
+      "alt": "The Energy Centre tower on Poydras Street, New Orleans"
+    },
+    "bankplus-tower": {
+      "file": "File:BankPlus Tower - 909 Poydras (55152085510).jpg",
+      "alt": "BankPlus Tower at 909 Poydras Street"
+    },
+    "sheraton-new-orleans": {
+      "file": "File:Canal St NOLA CBD Sept 2009 Sheraton Bug.JPG",
+      "alt": "The Sheraton New Orleans tower on Canal Street"
+    },
+    "new-orleans-marriott": {
+      "file": "File:Vxla-us-la-neworleans-frenchquarter-hotel-marriott.jpg",
+      "alt": "The New Orleans Marriott tower on Canal Street",
+      "credit": "Eric Pancer"
+    },
+    "400-poydras-tower": {
+      "file": "File:400 Poydras New Orleans.jpg",
+      "alt": "The dark glass 400 Poydras Tower"
+    },
+    "one-canal-place": {
+      "file": "File:One Canal Place (55150808737).jpg",
+      "alt": "One Canal Place at the foot of Canal Street"
+    },
+    "1010-common": {
+      "file": "File:OrpheumHighrise3Oct07.jpg",
+      "alt": "The 1010 Common tower behind the Orpheum Theater"
+    },
+    "four-seasons-hotel-and-private-residences": {
+      "file": "File:Four Seasons Hotel and Private Residences New Orleans (55151701096).jpg",
+      "alt": "The Four Seasons Hotel and Private Residences tower, the former World Trade Center"
+    },
+    "225-baronne-street": {
+      "file": "File:225 Baronne Street, cropped.jpg",
+      "alt": "225 Baronne Street with its rooftop crown",
+      "credit": "Infrogmation of New Orleans (cropped by Xnatedawgx)"
+    },
+    "national-american-bank-building": {
+      "file": "File:Carondelet 200 July 2009 Top 2.JPG",
+      "alt": "The upper floors of the National American Bank Building at 200 Carondelet Street"
+    }
+  },
+  "pages": {
+    "views": {
+      "file": "File:New Orleans skyline-02.jpg",
+      "alt": "The New Orleans skyline at dusk"
+    }
+  }
+}

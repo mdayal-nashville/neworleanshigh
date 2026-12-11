@@ -19,6 +19,7 @@
 <link rel="preload" href="{{ url('/static/fonts/figtree-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
 <meta name="theme-color" content="#10202a">
 <link rel="stylesheet" href="{{ url('/static/site.css') }}">
+<link rel="stylesheet" href="{{ url('/static/photos.css') }}">
 {% if config.ga4_id %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ config.ga4_id }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ config.ga4_id }}');</script>
@@ -69,6 +70,7 @@
         <li><a href="{{ url('/advertise/') }}">Advertise or partner</a></li>
         <li><a href="{{ url('/disclosure/') }}">Affiliate disclosure</a></li>
         <li><a href="{{ url('/privacy/') }}">Privacy</a></li>
+        <li><a href="{{ url('/photo-credits/') }}">Photo credits</a></li>
         <li><a href="mailto:{{ config.contact_email }}?subject=Listing%20update">Report a change</a></li>
       </ul>
       {% if config.open_to_offers %}<p class="small">The {{ config.domain }} domain is open to offers: <a href="mailto:{{ config.contact_email }}?subject={{ config.domain }}%20domain">get in touch</a>.</p>{% endif %}
