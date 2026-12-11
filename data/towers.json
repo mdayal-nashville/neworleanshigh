@@ -16,7 +16,7 @@
     "summary": "The city's and the state's tallest building since 1972. It was called One Shell Square until 2018.",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
-      "https://en.wikipedia.com/wiki/List_of_tallest_buildings_in_Louisiana"
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Louisiana"
     ],
     "last_verified": "2026-12-11"
   },
@@ -34,7 +34,7 @@
     "developer": null,
     "amenities": [],
     "price_note": null,
-    "summary": "It has more floors than any other building in New Orleans, two more than the taller Hancock Whitney Center. Earlier names include Bank One Center and First NBC Center.",
+    "summary": "No building in New Orleans has more floors, though Hancock Whitney Center, with two fewer, is taller. It has gone by other names, including First NBC Center and, before that, Bank One Center.",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
     ],
@@ -135,10 +135,10 @@
     "developer": null,
     "amenities": [],
     "price_note": null,
-    "summary": "The tallest building on the downriver side of Canal Street.",
+    "summary": "No taller building stands downriver of Canal Street.",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
-      "https://www.wikipedia.org/wiki/List_of_tallest_buildings_in_Louisiana"
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Louisiana"
     ],
     "last_verified": "2026-12-11"
   },

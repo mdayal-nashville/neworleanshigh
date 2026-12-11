@@ -7,13 +7,13 @@ New Orleans High is an independent guide to the city from above: rooftop bars an
 
 ## What "checked" means
 
-Every listing carries a date. On that date we compared it with the venue's own website and recent local reporting, and we link those sources at the bottom of each page. If we could not confirm something, such as the floor number, whether a rooftop is heated, or whether kids can come, we say "not confirmed" rather than guess.
+Every listing carries a date. On that date we compared it with the sources linked at the bottom of its page: the venue's own website where it has one, plus local reporting and travel guides. If we could not confirm something, such as the floor number, whether a rooftop is heated, or whether kids can come, we say "not confirmed" rather than guess.
 
 Each week we re-check a batch of listings, starting with the ones checked longest ago, and we check sooner when news breaks about an opening, closing or renovation. The date on each listing tells you when it was last checked. Rooftops that close are removed from the lists.
 
 ## How we use software
 
-We use AI research tools to help us monitor venue websites and local news for changes and to draft updates. A person reviews every change before it is published, and nothing goes live without a source behind it.
+We use AI research tools to help us monitor venue websites and local news for changes and to draft updates. Updates are drafted with those tools and approved by the site's owner before they go live, and every listing links the sources behind it.
 
 ## Tell us what changed
 

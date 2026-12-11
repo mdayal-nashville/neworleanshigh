@@ -24,4 +24,4 @@ New Orleans is flat, so height has to come from somewhere: a tower, a helicopter
 
 If you'd rather have a drink in your hand, these are the highest rooftops in town.
 
-{{ rooftop_list(slugs=["bleu-perdu-third-measure-fairmont", "ingenue-troubadour", "pool-club-virgin-hotels", "hot-tin-pontchartrain"]) }}
+{{ rooftop_list(slugs=["bleu-perdu-third-measure-fairmont", "pool-club-virgin-hotels", "hot-tin-pontchartrain"]) }}
