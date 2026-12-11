@@ -1,0 +1,69 @@
+# New Orleans High site settings.
+# Fill in the IDs below as you get approved for each program. Anything left
+# empty is simply not shown, so the site never shows a broken or fake link.
+
+title: New Orleans High
+tagline: Rooftops, river views and the skyline above the Big Easy
+base_url: https://neworleanshigh.com
+domain: neworleanshigh.com
+
+# Everything city-specific that the templates and build.py need.
+city:
+  name: New Orleans
+  state: LA
+  headline: Above the ordinary in New Orleans.
+  hero_alt: Illustration of the New Orleans skyline at dusk across the Mississippi, with the Superdome, the river bridge and rooftop bars lit in gaslight gold
+# Neighborhoods that count as "nearby" each other when suggesting hotels.
+areas:
+  CBD: downtown
+  Warehouse District: downtown
+  French Quarter: quarter
+language: en-US
+
+# Public contact address shown on the About and Advertise pages.
+# NOT ACTIVE YET: set up Forward Email for neworleanshigh.com at launch
+# (two MX records and one encrypted forward-email TXT record at GoDaddy),
+# the same way as nashvillehigh.com (the owner's other site).
+contact_email: hello@neworleanshigh.com
+
+# Analytics. Mediavine Journey requires Google Analytics 4.
+ga4_id: ""      # create a "New Orleans High" GA4 property at launch
+cloudflare_beacon_token: "" # optional, cookie-free analytics
+
+# Display ads. Paste the network's site ID once approved.
+adsense_client: ""          # e.g. ca-pub-1234567890 (interim, before Journey)
+# Paste the exact <script> tag your ad network gives you (e.g. Journey by
+# Mediavine). When set, it replaces AdSense.
+ad_head_snippet: ""
+
+# Affiliate link templates. {q} is replaced with a URL-encoded search query,
+# and {page} with a label for the page the link is on (e.g. guides_helicopter_tours),
+# so each program's reports show which pages earn.
+# Leave empty to link straight to the official site instead.
+# Prefix for the {page} campaign label, so this site's clicks are told apart
+# from Nashville High's in the shared Stay22 and GetYourGuide accounts.
+campaign_prefix: nola_
+affiliate:
+  # Stay22 (affiliate ID: nashvillehigh, shared with Nashville High; add
+  # neworleanshigh.com as a site in the Stay22 dashboard before launch). {q} is the hotel's name; Stay22 sends
+  # the reader to that hotel's page on Hotels.com, Booking.com or Expedia.
+  hotels: "https://www.stay22.com/allez/roam?aid=nashvillehigh&campaign={page}&hotelname={q}&address={q}%2C+New+Orleans%2C+LA"
+  # Tours: GetYourGuide (partner ID SSTNMFC). {q} is "New Orleans " plus the
+  # experience name. Set "tour_link": false on an experience the booking
+  # sites don't carry.
+  tours: "https://www.getyourguide.com/s/?q={q}&partner_id=SSTNMFC&utm_medium=online_publisher&cmp={page}"
+  # Viator (partner ID P00337302), used instead for experiences whose
+  # "platforms" include Viator. Leave empty until the owner finishes Viator's
+  # ID verification (unverified accounts don't earn), then set it to:
+  # https://www.viator.com/searchResults/all?text={q}&pid=P00337302&mcid=42383&medium=link&campaign={page}
+  tours_alt: ""
+  pool_passes: "" # e.g. ResortPass partner link with {q}
+
+# Paid placements. Each sponsor renders as a clearly labeled block
+# with rel="sponsored". Leave the list empty when there are none.
+sponsors:
+  high_rises: []   # [{name: "...", url: "https://...", blurb: "..."}]
+  rooftops: []
+
+# Footer note that the domain is open to offers (keeps a sale option alive).
+open_to_offers: false
