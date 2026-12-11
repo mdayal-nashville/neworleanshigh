@@ -1,0 +1,97 @@
+{% set WINTER = {"enclosed/heated": "Enclosed or heated", "partially covered": "Partly covered", "open-air only": "Open-air only"} %}
+{% set RES = {"accepted": "Takes reservations", "walk-in only": "Walk-in only", "required": "Reservations required", "groups only": "Reservations for groups"} %}
+{% set AGE = {"21+": "21 and over", "all ages": "All ages", "all ages until a set hour": "All ages until evening"} %}
+{% set STATUS = {"opening": "Opening soon", "seasonal": "Seasonal", "temporarily_closed": "Temporarily closed", "closed": "Closed"} %}
+
+{% macro height(r, cls="") -%}
+<div class="height {{ cls }}{% if not r.floor %} none{% endif %}" {% if r.floor %}aria-label="Floor {{ r.floor }}"{% else %}aria-label="Floor not confirmed"{% endif %}>
+  <b>{{ r.floor if r.floor else "–" }}</b><span>{{ "floor" if r.floor else "floor n/a" }}</span>
+</div>
+{%- endmacro %}
+
+{% macro rooftop_facts(r) -%}
+<ul class="facts">
+  {% if r.status in STATUS %}<li class="warm">{{ STATUS[r.status] }}</li>{% endif %}
+  {% if r.winter in WINTER %}<li{% if r.winter == "enclosed/heated" %} class="warm"{% endif %}>{{ WINTER[r.winter] }}</li>{% endif %}
+  {% if r.reservations in RES %}<li>{{ RES[r.reservations] }}</li>{% endif %}
+  {% if r.age_policy in AGE %}<li>{{ AGE[r.age_policy] }}</li>{% endif %}
+  {% if r.pool %}<li>Pool</li>{% endif %}
+  {% for v in (r.views or [])[:3] %}<li>{{ v | cap }} view</li>{% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro tower_height(t, cls="") -%}
+<div class="height {{ cls }}{% if not t.floors %} none{% endif %}">
+  <b>{{ t.floors if t.floors else "–" }}</b><span>{{ "floors" if t.floors else "floors n/a" }}</span>
+</div>
+{%- endmacro %}
+
+{% macro sources(items, last_verified) -%}
+<div class="sources">
+  <p>Last checked {{ fmt_date(last_verified) }} against:</p>
+  <ul>
+  {% for s in items %}<li><a href="{{ s }}" rel="nofollow noopener" target="_blank">{{ source_label(s) }}</a></li>{% endfor %}
+  </ul>
+</div>
+{%- endmacro %}
+
+{% macro sponsor_block(list) -%}
+{% for s in list %}
+<aside class="box sponsor">
+  <p class="label">Sponsored</p>
+  <h2><a href="{{ s.url }}" rel="sponsored noopener" target="_blank">{{ s.name }}</a></h2>
+  <p>{{ s.blurb }}</p>
+</aside>
+{% endfor %}
+{%- endmacro %}
+
+{% macro floor_badge(n, word="floor") -%}
+{% if n %}<div class="floor"><b>{{ n }}</b><span>{{ word }}</span></div>{% else %}<div class="floor unknown"><b>{{ word | cap }} not confirmed</b></div>{% endif %}
+{%- endmacro %}
+
+{% macro rooftop_card(r) -%}
+<li class="card"
+    data-winter="{{ r.winter or '' }}"
+    data-reservations="{{ r.reservations or '' }}"
+    data-age="{{ r.age_policy or '' }}"
+    data-views="{{ (r.views or []) | join('|') }}"
+    data-good="{{ (r.good_for or []) | join('|') }}"
+    data-hood="{{ r.neighborhood or '' }}">
+  <div class="card-art">{{ rooftop_art(r) }}{{ floor_badge(r.floor) }}</div>
+  <div class="card-body">
+    <h3><a href="{{ url('/rooftops/' ~ r.slug ~ '/') }}">{{ r.name }}</a></h3>
+    <p class="where">{% if r.host_building %}{{ r.host_building }}, {% endif %}{{ r.neighborhood }}</p>
+    {% if r.summary %}<p class="summary">{{ r.summary }}</p>{% endif %}
+    {{ rooftop_facts(r) }}
+    <p class="verified">Checked {{ fmt_date(r.last_verified) }}</p>
+  </div>
+</li>
+{%- endmacro %}
+
+{% macro tower_card(t) -%}
+<li class="card">
+  <div class="card-art">{{ tower_art(t) }}{{ floor_badge(t.floors, "floors") }}</div>
+  <div class="card-body">
+    <h3><a href="{{ url('/high-rises/' ~ t.slug ~ '/') }}">{{ t.name }}</a></h3>
+    <p class="where">{{ t.neighborhood }}{% if t.height_ft %}, {{ t.height_ft }} ft{% endif %}{% if t.year_completed %}, {{ "expected " if t.status != "completed" }}{{ t.year_completed }}{% endif %}</p>
+    {% if t.summary %}<p class="summary">{{ t.summary }}</p>{% endif %}
+    <ul class="facts">
+      {% if t.tenure %}<li>{{ t.tenure | cap }}</li>{% endif %}
+      {% if t.status != "completed" %}<li class="warm">{{ t.status | cap }}</li>{% endif %}
+      {% if t.units %}<li>{{ t.units }} homes</li>{% endif %}
+    </ul>
+  </div>
+</li>
+{%- endmacro %}
+
+{% macro page_head(title, lede=None, theme="views", crumbs=None) -%}
+<header class="page-head">
+  <img src="{{ url('/static/art/' ~ theme ~ '.svg') }}" alt="">
+  <div class="wrap">
+    {% if crumbs %}<p class="crumbs"><a href="{{ url(crumbs[1]) }}">{{ crumbs[0] }}</a>{% if crumbs|length > 2 %} / {{ crumbs[2] }}{% endif %}</p>{% endif %}
+    <h1>{{ title }}</h1>
+    {% if lede %}<p class="lede">{{ lede }}</p>{% endif %}
+    {{ caller() if caller is defined else "" }}
+  </div>
+</header>
+{%- endmacro %}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="{{ config.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page_title %}{{ page_title }} | {{ config.title }}{% else %}{{ config.title }}: {{ config.tagline }}{% endif %}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ abs_url(page_path) }}">
+<meta property="og:type" content="{% block og_type %}website{% endblock %}">
+<meta property="og:site_name" content="{{ config.title }}">
+<meta property="og:title" content="{{ page_title or config.title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ abs_url(page_path) }}">
+<meta property="og:image" content="{{ abs_url('/static/og.png') }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ url('/static/favicon.svg') }}" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="{{ config.title }} guides" href="{{ url('/feed.xml') }}">
+<link rel="preload" href="{{ url('/static/fonts/big-shoulders-display-latin-900-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ url('/static/fonts/figtree-latin-400-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#10202a">
+<link rel="stylesheet" href="{{ url('/static/site.css') }}">
+{% if config.ga4_id %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ config.ga4_id }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ config.ga4_id }}');</script>
+{% endif %}
+{% if config.ad_head_snippet %}
+{{ config.ad_head_snippet | safe }}
+{% elif config.adsense_client %}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ config.adsense_client }}" crossorigin="anonymous"></script>
+{% endif %}
+{% block head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="{{ url('/') }}">{{ config.title }}</a>
+    <nav class="nav" aria-label="Main">
+      {% set sections = [('/rooftops/', 'Rooftops'), ('/views/', 'Free views'), ('/high-rises/', 'High-rises'), ('/guides/', 'Guides')] %}
+      {% for href, label in sections %}
+      <a href="{{ url(href) }}"{% if page_path.startswith(href) %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="mark" href="{{ url('/') }}">{{ config.title }}</a>
+      <p>{{ config.tagline }}. Every listing shows the date we last checked it against the venue's own site and recent local news.</p>
+    </div>
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="{{ url('/rooftops/') }}">Every rooftop, highest first</a></li>
+        <li><a href="{{ url('/views/') }}">Free skyline views</a></li>
+        <li><a href="{{ url('/high-rises/') }}">High-rise towers</a></li>
+        <li><a href="{{ url('/guides/') }}">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>About</h2>
+      <ul>
+        <li><a href="{{ url('/about/') }}">How we check listings</a></li>
+        <li><a href="{{ url('/advertise/') }}">Advertise or partner</a></li>
+        <li><a href="{{ url('/disclosure/') }}">Affiliate disclosure</a></li>
+        <li><a href="{{ url('/privacy/') }}">Privacy</a></li>
+        <li><a href="mailto:{{ config.contact_email }}?subject=Listing%20update">Report a change</a></li>
+      </ul>
+      {% if config.open_to_offers %}<p class="small">The {{ config.domain }} domain is open to offers: <a href="mailto:{{ config.contact_email }}?subject={{ config.domain }}%20domain">get in touch</a>.</p>{% endif %}
+    </div>
+  </div>
+</footer>
+{% block scripts %}{% endblock %}
+{% if config.cloudflare_beacon_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ config.cloudflare_beacon_token }}"}'></script>{% endif %}
+</body>
+</html>

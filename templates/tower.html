@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block head %}
+<script type="application/ld+json">{{ breadcrumbs(("Home", "/"), ("High-rises", "/high-rises/"), (t.name, page_path)) | tojson }}</script>
+{% endblock %}
+{% block main %}
+<header class="page-head detail-head">
+  <div class="wrap">
+    <div>
+      <p class="crumbs"><a href="{{ url('/high-rises/') }}">High-rises</a> / {{ t.neighborhood }}</p>
+      <h1>{{ t.name }}</h1>
+      <p class="where">{{ t.neighborhood }}{% if t.height_ft %}, {{ t.height_ft }} feet{% endif %}{% if t.status != "completed" %}, {{ t.status }}{% endif %}</p>
+      <div class="actions"><a class="btn btn-ghost" href="{{ maps_link(t.name, t.address) }}" rel="noopener" target="_blank">See it on a map</a></div>
+    </div>
+    <div class="detail-art">{{ tower_art(t, tall=True) }}{{ m.floor_badge(t.floors, "floors") }}</div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="detail-grid">
+    <div class="prose">
+      {% if t.summary %}<p class="lede">{{ t.summary }}</p>{% endif %}
+      {% if t.amenities %}
+      <h2>Amenities</h2>
+      <ul class="facts">{% for a in t.amenities %}<li>{{ a | cap }}</li>{% endfor %}</ul>
+      {% endif %}
+      {% if t.price_note %}
+      <h2>Prices</h2>
+      <p>{{ t.price_note }}</p>
+      <p class="small muted">A snapshot, not a quote. Ask a licensed agent for current listings and HOA dues.</p>
+      {% endif %}
+      {{ m.sponsor_block(config.sponsors.high_rises or []) }}
+      {% if nearby %}
+      <h2>Other towers in {{ t.neighborhood }}</h2>
+      {{ tower_list(slug=nearby | map(attribute='slug') | list) }}
+      {% endif %}
+    </div>
+    <aside>
+      <dl class="spec">
+        {% if t.address %}<dt>Address</dt><dd>{{ t.address }}</dd>{% endif %}
+        <dt>Floors</dt><dd>{{ t.floors or "Not confirmed" }}</dd>
+        <dt>Height</dt><dd>{{ (t.height_ft ~ " ft") if t.height_ft else "Not confirmed" }}</dd>
+        <dt>{{ "Completed" if t.status == "completed" else "Expected" }}</dt><dd>{{ t.year_completed or "Not confirmed" }}</dd>
+        <dt>Type</dt><dd>{{ (t.tenure or "Not confirmed") | cap }}</dd>
+        {% if t.units %}<dt>Homes</dt><dd>{{ t.units }}</dd>{% endif %}
+        {% if t.developer %}<dt>Developer</dt><dd>{{ t.developer }}</dd>{% endif %}
+      </dl>
+      {{ m.sources(t.sources or [], t.last_verified) }}
+    </aside>
+  </div>
+</div>
+{% endblock %}

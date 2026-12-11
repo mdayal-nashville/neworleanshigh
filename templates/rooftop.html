@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block head %}
+<script type="application/ld+json">{{ place_jsonld(r) | tojson }}</script>
+<script type="application/ld+json">{{ breadcrumbs(("Home", "/"), ("Rooftops", "/rooftops/"), (r.name, page_path)) | tojson }}</script>
+{% endblock %}
+{% block main %}
+<header class="page-head detail-head">
+  <div class="wrap">
+    <div>
+      <p class="crumbs"><a href="{{ url('/rooftops/') }}">Rooftops</a> / {{ r.neighborhood }}</p>
+      <h1>{{ r.name }}</h1>
+      <p class="where">{% if r.host_building %}{{ r.host_building }}, {% endif %}{{ r.neighborhood }}</p>
+      <div class="actions">
+        {% if r.website %}<a class="btn btn-neon" href="{{ r.website }}" rel="noopener" target="_blank">Official website</a>{% endif %}
+        <a class="btn {{ 'btn-ghost' if r.website else 'btn-neon' }}" href="{{ maps_link(r.name, r.address) }}" rel="noopener" target="_blank">Get directions</a>
+      </div>
+    </div>
+    <div class="detail-art">{{ rooftop_art(r, tall=True) }}{{ m.floor_badge(r.floor) }}</div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="detail-grid">
+    <div class="prose">
+      {% if r.summary %}<p class="lede">{{ r.summary }}</p>{% endif %}
+      {% if r.status_note %}<p class="status-note">{{ r.status_note }}.</p>{% endif %}
+      {{ m.rooftop_facts(r) }}
+
+      {% if host_hotel %}
+      {% set book = affiliate('hotels', host_hotel.name) %}
+      <h2>Stay in the building</h2>
+      <p>{{ r.name }} is at {{ host_hotel.name }}. Staying there puts the rooftop an elevator ride from your room.</p>
+      {% if book %}<p><a class="btn btn-neon" href="{{ book }}" rel="sponsored noopener" target="_blank">Check rates at {{ host_hotel.name }}</a></p>{% elif host_hotel.website %}<p><a href="{{ host_hotel.website }}" rel="noopener" target="_blank">Hotel website</a></p>{% endif %}
+      {% endif %}
+
+      {% if nearby_hotels %}
+      <h2>{{ "Other hotels nearby" if host_hotel else "Stay nearby" }}</h2>
+      <p>Hotels close to {{ r.neighborhood }} with their own rooftop.</p>
+      <ul class="view-list">
+        {% for h in nearby_hotels %}
+        {% set book = affiliate('hotels', h.name) %}
+        <li><strong>{{ h.name }}</strong>{% if h.rooftop_name %}, home to {{ h.rooftop_name }}{% endif %}.
+          {% if book %}<a href="{{ book }}" rel="sponsored noopener" target="_blank">Check rates</a>{% elif h.website %}<a href="{{ h.website }}" rel="noopener" target="_blank">Hotel website</a>{% endif %}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% if config.affiliate.hotels and (host_hotel or nearby_hotels) %}
+      <p class="disclose">"Check rates" links are affiliate links. If you book through them we may earn a commission at no extra cost to you. It never decides what we list. <a href="{{ url('/disclosure/') }}">More</a>.</p>
+      {% endif %}
+
+      {% if related %}
+      <h2>More rooftops in {{ r.neighborhood }}</h2>
+      {% set items = related %}{% include "_rooftop_rows.html" %}
+      {% endif %}
+    </div>
+
+    <aside>
+      <dl class="spec">
+        {% if r.address %}<dt>Address</dt><dd>{{ r.address }}</dd>{% endif %}
+        <dt>Floor</dt><dd>{{ r.floor_or_height or "Not confirmed" }}</dd>
+        <dt>Type</dt><dd>{{ r.type | cap }}</dd>
+        {% if r.views %}<dt>Views</dt><dd>{{ r.views | join(', ') | cap }}</dd>{% endif %}
+        <dt>In winter</dt><dd>{{ m.WINTER.get(r.winter, "Not confirmed") }}</dd>
+        <dt>Reservations</dt><dd>{{ m.RES.get(r.reservations, "Not confirmed") }}</dd>
+        <dt>Ages</dt><dd>{{ m.AGE.get(r.age_policy, "Not confirmed") }}</dd>
+        {% if r.dress_code %}<dt>Dress code</dt><dd>{{ r.dress_code }}</dd>{% endif %}
+        {% if r.pool %}<dt>Pool</dt><dd>{{ r.pool }}</dd>{% endif %}
+        {% if r.good_for %}<dt>Good for</dt><dd>{{ r.good_for | join(', ') | cap }}</dd>{% endif %}
+      </dl>
+      <p class="small muted" style="margin-top:1rem">Hours and policies change, especially in winter. Check the venue's site before you go, and <a href="mailto:{{ config.contact_email }}?subject={{ ('Update: ' ~ r.name) | urlencode }}">tell us</a> if something here is out of date.</p>
+      {{ m.sources(r.sources or [], r.last_verified) }}
+    </aside>
+  </div>
+</div>
+{% endblock %}

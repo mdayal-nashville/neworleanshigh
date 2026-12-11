@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block body_class %}home{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "WebSite", "name": config.title, "url": config.base_url} | tojson }}</script>
+{% endblock %}
+{% block main %}
+<section class="hero">
+  <img class="hero-art" src="{{ url('/static/art/skyline.svg') }}" alt="{{ config.city.hero_alt }}">
+  <div class="wrap">
+    <h1>{{ config.city.headline }}</h1>
+    <p class="lede">{{ rooftops | length }} rooftop bars, pools and decks, free river views and the towers behind them. Every listing is checked and dated, so you know it's still open before you head up.</p>
+    <div class="actions">
+      <a class="btn btn-neon" href="{{ url('/rooftops/') }}">Find a rooftop</a>
+      <a class="btn btn-ghost" href="{{ url('/views/') }}">Free skyline views</a>
+    </div>
+    <ul class="quick" aria-label="Popular picks">
+      <li><a href="{{ url('/guides/new-years-eve-from-above/') }}">New Year's Eve from above</a></li>
+      <li><a href="{{ url('/guides/rooftop-pool-day-passes/') }}">Rooftop pool day passes</a></li>
+      <li><a href="{{ url('/guides/see-new-orleans-from-above/') }}">Observation deck and helicopters</a></li>
+      <li><a href="{{ url('/rooftops/') }}?sunset=1">Sunset views</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>How high do you want to go?</h2>
+        <p>The highest rooftops in town, drawn to scale. The open-air deck at Vue Orleans is 34 floors up; Mambo's, the rooftop on Bourbon Street, is on the third.</p>
+      </div>
+      <div class="scroll-btns" data-scroll-btns>
+        <button type="button" aria-label="Scroll back" data-dir="-1">&larr;</button>
+        <button type="button" aria-label="Scroll forward" data-dir="1">&rarr;</button>
+      </div>
+    </div>
+    {% set tallest = rooftops | selectattr('floor') | list %}
+    <ul class="scroller" data-scroller>
+      {% for r in tallest[:10] %}{{ m.rooftop_card(r) }}{% endfor %}
+    </ul>
+    <p><a class="btn btn-line" href="{{ url('/rooftops/') }}">See all {{ rooftops | length }} rooftops</a></p>
+  </div>
+</section>
+
+<section class="band mist">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>Plan the big night</h2>
+        <p>Guides built from our checked listings, so they change when the venues do.</p>
+      </div>
+      <a href="{{ url('/guides/') }}">All guides</a>
+    </div>
+    <div class="tiles">
+      {% for g in (guides | sort(attribute='featured', reverse=True))[:5] %}
+      <a class="tile{% if g.featured %} feature{% endif %}" href="{{ url('/guides/' ~ g.slug ~ '/') }}">
+        <img src="{{ url('/static/art/' ~ (g.theme or 'hotel') ~ '.svg') }}" alt="">
+        <strong>{{ g.title }}</strong>
+        <span>{{ g.description }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>A pool on the roof</h2>
+        <p>Hotel rooftops with a pool, most of them open to non-guests with a day pass. Check the guide for prices and age rules.</p>
+      </div>
+      <a href="{{ url('/guides/rooftop-pool-day-passes/') }}">Rooftop pool day passes</a>
+    </div>
+    {% set pools = rooftops | selectattr('pool') | list %}
+    <ul class="cards">{% for r in pools[:6] %}{{ m.rooftop_card(r) }}{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <h2>The skyline, tower by tower</h2>
+        <p>{{ config.city.name }}'s tallest towers by floor count. The ten tallest all went up between 1968 and 1987.</p>
+      </div>
+      <a href="{{ url('/high-rises/') }}">All {{ towers | length }} high-rises</a>
+    </div>
+    {% set tl = towers | selectattr('floors') | sort(attribute='floors', reverse=True) | list %}
+    {% set tmax = tl[0].floors if tl else 1 %}
+    <ol class="towers-chart">
+      {% for t in tl[:10] %}
+      <li><a href="{{ url('/high-rises/' ~ t.slug ~ '/') }}">
+        <b>{{ t.floors }}</b>
+        <span class="col{% if t.status != 'completed' %} future{% endif %}" style="--h: {{ (t.floors / tmax * 100) | round(1) }}%"></span>
+        <span class="name">{{ t.name }}</span>
+      </a></li>
+      {% endfor %}
+    </ol>
+    <p class="legend"><span><i></i>Built</span><span><i class="future"></i>Under construction or planned</span></p>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script>
+{
+  const sc = document.querySelector("[data-scroller]");
+  document.querySelectorAll("[data-scroll-btns] button").forEach(b => b.addEventListener("click", () => {
+    sc.scrollBy({ left: Number(b.dataset.dir) * sc.clientWidth * 0.8, behavior: "smooth" });
+  }));
+}
+</script>
+{% endblock %}
