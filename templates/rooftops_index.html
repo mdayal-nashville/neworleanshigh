@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block head %}
+<script type="application/ld+json">{{ itemlist(page_title, rooftops, '/rooftops/') | tojson }}</script>
+{% endblock %}
+{% block main %}
+{% call m.page_head("Every " ~ config.city.name ~ " rooftop, highest first", rooftops | length ~ " rooftop bars, restaurants, pools and decks. The big number is the floor you'll be on, where the venue or a reliable source confirms it.", "views") %}{% endcall %}
+
+<div class="filterbar">
+  <form class="wrap" aria-label="Filter rooftops" onsubmit="return false">
+    <button type="button" class="chip" aria-pressed="false" data-filter="winter">Covered or indoors</button>
+    <button type="button" class="chip" aria-pressed="false" data-filter="reserve">Takes reservations</button>
+    <button type="button" class="chip" aria-pressed="false" data-filter="allages">All ages</button>
+    <button type="button" class="chip" aria-pressed="false" data-filter="sunset">Sunset views</button>
+    <button type="button" class="chip" aria-pressed="false" data-filter="groups">Good for groups</button>
+    <button type="button" class="chip" aria-pressed="false" data-filter="pool">Has a pool</button>
+    <label>Area
+      <select data-hood-select>
+        <option value="">Anywhere</option>
+        {% for h in rooftops | map(attribute='neighborhood') | unique | sort %}<option>{{ h }}</option>{% endfor %}
+      </select>
+    </label>
+  </form>
+</div>
+
+<div class="wrap">
+  {{ m.sponsor_block(config.sponsors.rooftops or []) }}
+  <p class="count" aria-live="polite" data-count>Showing all {{ rooftops | length }}.</p>
+  {{ rooftop_list() }}
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url('/static/filters.js') }}" defer></script>{% endblock %}

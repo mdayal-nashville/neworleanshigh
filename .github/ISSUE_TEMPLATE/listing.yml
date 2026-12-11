@@ -1,0 +1,30 @@
+name: Add or fix a listing
+description: Tell the Monday update about a new rooftop, a change, or a closure.
+title: "Add: "
+labels: ["listing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start the title with **Add:**, **Fix:** or **Closed:** and the venue name, for example `Add: Skyline Bar at the new Ritz`.
+        The Monday update checks it against the venue's own site and recent local news before anything goes live, and the pull request will close this issue when you merge it.
+  - type: input
+    id: venue
+    attributes:
+      label: Venue or building
+      placeholder: Skyline Bar, 123 Example St
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What's new or wrong?
+      description: A sentence is enough. Hours, a closure, a new rooftop, a wrong floor number.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link (optional)
+      description: The venue's site or a news story, if you have one.
+      placeholder: https://

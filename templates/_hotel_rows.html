@@ -1,0 +1,14 @@
+<ul class="view-list">
+{% for h in items %}
+  {% set rt = rooftops | selectattr('host_building', 'equalto', h.name) | list %}
+  <li id="{{ h.slug }}">
+    <h3>{{ h.name }}</h3>
+    <p class="muted small">{{ h.neighborhood }}{% if h.rooftop_name %}. Rooftop: {% if rt %}<a href="{{ url('/rooftops/' ~ rt[0].slug ~ '/') }}">{{ h.rooftop_name }}</a>{% else %}{{ h.rooftop_name }}{% endif %} ({{ h.rooftop_type }}){% endif %}{% if h.open_to_public == true %}, open to non-guests{% elif h.open_to_public == false %}, hotel guests only{% endif %}.</p>
+    {% set book = affiliate('hotels', h.name) %}
+    <p class="small">
+      {% if book %}<a class="btn btn-neon" href="{{ book }}" rel="sponsored noopener" target="_blank">Check rates</a>{% endif %}
+      {% if h.website %}<a href="{{ h.website }}" rel="noopener" target="_blank">Hotel website</a>{% endif %}
+    </p>
+  </li>
+{% endfor %}
+</ul>

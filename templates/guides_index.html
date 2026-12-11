@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+{% call m.page_head("Guides", "Seasonal and occasion guides, rebuilt from our checked listings whenever something changes.", "nye") %}{% endcall %}
+<div class="wrap article">
+  <div class="tiles">
+  {% for g in guides | sort(attribute='featured', reverse=True) %}
+    <a class="tile{% if g.featured %} feature{% endif %}" href="{{ url('/guides/' ~ g.slug ~ '/') }}">
+      <img src="{{ url('/static/art/' ~ (g.theme or 'hotel') ~ '.svg') }}" alt="">
+      <strong>{{ g.title }}</strong>
+      <span>{{ g.description }} Updated {{ fmt_date(g.updated or g.date) }}.</span>
+    </a>
+  {% endfor %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block og_type %}article{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Article", "headline": g.title, "description": g.description,
+  "datePublished": g.date | string, "dateModified": (g.updated or g.date) | string,
+  "author": {"@type": "Organization", "name": config.title, "url": config.base_url},
+  "publisher": {"@type": "Organization", "name": config.title}, "mainEntityOfPage": abs_url(page_path)} | tojson }}</script>
+{% endblock %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+{% call m.page_head(g.title, g.description, g.theme or "hotel", ("Guides", "/guides/")) %}<p class="meta small">Updated {{ fmt_date(g.updated or g.date) }}. Listings come from our checked database, so they change when the venues do.</p>{% endcall %}
+<article class="wrap article">
+  {% if config.affiliate.hotels or config.affiliate.tours or config.affiliate.pool_passes %}
+  <p class="disclose">Some links on this page are affiliate links. If you book through them we may earn a commission at no extra cost to you. It never decides what we list. <a href="{{ url('/disclosure/') }}">More</a>.</p>
+  {% endif %}
+  <div class="prose">
+    {{ g.body }}
+  </div>
+</article>
+{% endblock %}

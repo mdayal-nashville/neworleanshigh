@@ -1,0 +1,8 @@
+# built by CI (see .github/workflows/site.yml)
+docs/
+preview/
+static/fonts/
+static/og.png
+__pycache__/
+*.pyc
+.DS_Store

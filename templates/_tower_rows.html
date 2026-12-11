@@ -1,0 +1,4 @@
+{% import "_macros.html" as m with context %}
+<ul class="cards">
+{% for t in items %}{{ m.tower_card(t) }}{% endfor %}
+</ul>

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+{% call m.page_head("Free places to see the " ~ config.city.name ~ " skyline", "You don't need a bar tab for a good view. These parks, levees and the river ferry cost little or nothing.", "views") %}{% endcall %}
+<div class="wrap article">
+  <ul class="view-list">
+  {% for v in viewpoints %}
+    <li id="{{ v.slug }}">
+      <h3>{{ v.name }}</h3>
+      <p class="muted small">{{ v.neighborhood }}</p>
+      {% if v.summary %}<p>{{ v.summary }}</p>{% endif %}
+      {% if v.what_you_see %}<p><strong>What you see:</strong> {{ v.what_you_see }}</p>{% endif %}
+      {% if v.best_time %}<p><strong>Best time:</strong> {{ v.best_time }}</p>{% endif %}
+      {% if v.access_notes %}<p><strong>Getting there:</strong> {{ v.access_notes }}</p>{% endif %}
+      {% if v.fee %}<p><strong>Cost:</strong> {{ v.fee }}</p>{% endif %}
+      <p class="small"><a href="{{ maps_link(v.name, v.address_or_location) }}" rel="noopener" target="_blank">Open in Maps</a></p>
+      <p class="verified">Checked {{ fmt_date(v.last_verified) }}{% if v.sources %}: {% for s in v.sources %}<a href="{{ s }}" rel="nofollow noopener" target="_blank">{{ source_label(s) }}</a>{{ ", " if not loop.last }}{% endfor %}{% endif %}</p>
+    </li>
+  {% endfor %}
+  </ul>
+  <p class="actions"><a class="btn btn-neon" href="{{ url('/rooftops/') }}">Want a drink with your view? See every rooftop</a></p>
+</div>
+{% endblock %}

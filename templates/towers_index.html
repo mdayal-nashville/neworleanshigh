@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block head %}
+<script type="application/ld+json">{{ itemlist(page_title, towers, '/high-rises/') | tojson }}</script>
+{% endblock %}
+{% block main %}
+{% call m.page_head("The " ~ config.city.name ~ " skyline, tallest first", towers | length ~ " towers: offices, hotels and the ones people live in. The big number is the floor count.", "hotel") %}{% endcall %}
+<div class="wrap article">
+  {{ m.sponsor_block(config.sponsors.high_rises or []) }}
+  {% set done = towers | selectattr('status', 'equalto', 'completed') | list %}
+  {% set rising = towers | rejectattr('status', 'equalto', 'completed') | list %}
+  <h2>Built</h2>
+  {{ tower_list(status="completed") }}
+  {% if rising %}
+  <h2>Going up or planned</h2>
+  <p>Dates and heights for unfinished towers come from developers and news reports, and often change.</p>
+  {{ tower_list(status=["under construction", "proposed"]) }}
+  {% endif %}
+  <p class="small muted" style="margin-top:2rem">We don't sell real estate. Prices and availability change daily; check current listings with a licensed agent. Real estate professionals can <a href="{{ url('/advertise/') }}">sponsor this section</a>.</p>
+</div>
+{% endblock %}

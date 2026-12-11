@@ -1,0 +1,4 @@
+{% import "_macros.html" as m with context %}
+<ul class="cards" data-rows>
+{% for r in items %}{{ m.rooftop_card(r) }}{% endfor %}
+</ul>

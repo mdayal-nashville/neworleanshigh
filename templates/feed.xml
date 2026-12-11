@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ config.title }} guides</title>
+  <link href="{{ abs_url('/feed.xml') }}" rel="self"/>
+  <link href="{{ config.base_url }}/"/>
+  <id>{{ config.base_url }}/</id>
+  <updated>{{ build_date }}T12:00:00Z</updated>
+  {% for g in items %}
+  <entry>
+    <title>{{ g.title }}</title>
+    <link href="{{ abs_url('/guides/' ~ g.slug ~ '/') }}"/>
+    <id>{{ abs_url('/guides/' ~ g.slug ~ '/') }}</id>
+    <updated>{{ g.updated or g.date }}T12:00:00Z</updated>
+    <summary>{{ g.description }}</summary>
+  </entry>
+  {% endfor %}
+</feed>

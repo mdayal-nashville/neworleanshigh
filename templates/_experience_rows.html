@@ -1,0 +1,18 @@
+<ul class="view-list">
+{% for e in items %}
+  <li id="{{ e.slug }}">
+    <h3>{{ e.name }}</h3>
+    <p class="muted small">{{ e.type | cap }}{% if e.operator %}, run by {{ e.operator }}{% endif %}{% if e.neighborhood_or_departure %}, from {{ e.neighborhood_or_departure }}{% endif %}</p>
+    {% if e.summary %}<p>{{ e.summary }}</p>{% endif %}
+    {% if e.price_note %}<p class="small"><strong>Price:</strong> {{ e.price_note }}</p>{% endif %}
+    {% set tour_kind = 'tours_alt' if ('Viator' in (e.platforms or []) and config.affiliate.tours_alt) else 'tours' %}
+    {% set tour = affiliate(tour_kind, config.city.name ~ ' ' ~ e.name) if e.tour_link is not sameas false else None %}
+    {% set pass = affiliate('pool_passes', e.name) if 'pool' in (e.type or '') else None %}
+    <p class="small">
+      {% if pass %}<a class="btn btn-neon" href="{{ pass }}" rel="sponsored noopener" target="_blank">Check day-pass prices</a>{% elif tour %}{% set site = 'GetYourGuide' if 'getyourguide.' in tour else ('Viator' if 'viator.' in tour else None) %}<a class="btn btn-neon" href="{{ tour }}" rel="sponsored noopener" target="_blank">{% if site and site in (e.platforms or []) %}Check prices and dates on {{ site }}{% elif site %}See {{ config.city.name }} {{ e.type }}s on {{ site }}{% else %}Check prices and dates{% endif %}</a>{% endif %}
+      {% if e.platforms %}<span class="muted">Listed on: {{ e.platforms | join(', ') }}.</span>{% endif %}
+    </p>
+    <p class="verified">Checked {{ fmt_date(e.last_verified) }}</p>
+  </li>
+{% endfor %}
+</ul>

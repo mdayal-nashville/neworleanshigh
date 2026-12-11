@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+{% call m.page_head("That page isn't here.", "It may have moved, or the venue may have closed. Start from the full list instead.", "views") %}
+<div class="actions"><a class="btn btn-neon" href="/rooftops/">All rooftops</a><a class="btn btn-ghost" href="/">Home</a></div>
+{% endcall %}
+{% endblock %}

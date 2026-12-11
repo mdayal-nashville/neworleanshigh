@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block head %}{% if p.noindex %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+{% call m.page_head(p.title, None, "views") %}{% endcall %}
+<article class="wrap article">
+  <div class="prose">
+    {{ p.body }}
+  </div>
+</article>
+{% endblock %}
