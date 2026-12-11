@@ -9,6 +9,8 @@ The site is plain static HTML. Agents edit data/*.json and content/*.md,
 run this script, run scripts/check.py, and commit.
 """
 import datetime as dt
+import os
+import subprocess
 import html
 import json
 import posixpath
@@ -32,6 +34,12 @@ TODAY = dt.date.today()
 
 LISTED_STATUSES = {"open", "seasonal", "temporarily_closed", "opening"}
 
+# Freely licensed photos (data/photos.json) are downloaded from Wikimedia
+# Commons at build time in GitHub Actions, or locally with --photos. Without
+# them every page falls back to its illustration.
+if (os.environ.get("GITHUB_ACTIONS") == "true" or "--photos" in sys.argv) and not PREVIEW:
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "fetch_photos.py")], check=False)
+
 
 # ---------------------------------------------------------------- loading
 def load_json(name, default):
@@ -46,6 +54,14 @@ def parse_front_matter(text):
         _, fm, body = text.split("---", 2)
         return yaml.safe_load(fm) or {}, body.strip()
     return {}, text
+
+
+PHOTOS = {}
+
+
+def photo(group, slug):
+    """Photo record for a listing ({src, alt, credit, license, ...}) or None."""
+    return PHOTOS.get(group, {}).get(slug)
 
 
 def floor_number(value):
@@ -167,6 +183,8 @@ def maps_link(name, address):
     return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote_plus(q)
 
 
+PHOTOS.update(load_json("photos_meta", {}))
+
 # ---------------------------------------------------------------- jinja
 env = Environment(
     loader=FileSystemLoader(ROOT / "templates"),
@@ -270,7 +288,7 @@ def tower_art(t, tall=False):
     return Markup(art.building_svg("t-" + t["slug"], t.get("floors"), MAX_TOWER_FLOORS, label=label, tall=tall))
 
 
-env.globals.update(rooftop_art=rooftop_art, tower_art=tower_art)
+env.globals.update(rooftop_art=rooftop_art, tower_art=tower_art, photo=photo)
 
 env.globals.update(rooftop_list=rooftop_list, tower_list=tower_list,
                    experience_list=experience_list, hotel_list=hotel_list,
@@ -352,6 +370,10 @@ def build():
               page_title=g["title"], description=g.get("description", ""))
     write("/guides/", "guides_index.html", lastmod=latest(guides, "updated"),
           page_title="Guides", description=f"Seasonal and occasion guides to {CITY} rooftops and views.")
+
+    credits = [(group, slug, p) for group, items in PHOTOS.items() for slug, p in items.items()]
+    write("/photo-credits/", "credits.html", credits=credits, page_title="Photo credits",
+          description="Where each photo on this site comes from, who took it and its license.", in_sitemap=False)
 
     for p in pages:
         Site.current = f"/{p['slug']}/"
