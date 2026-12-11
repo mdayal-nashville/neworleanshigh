@@ -21,13 +21,12 @@ areas:
 language: en-US
 
 # Public contact address shown on the About and Advertise pages.
-# NOT ACTIVE YET: set up Forward Email for neworleanshigh.com at launch
-# (two MX records and one encrypted forward-email TXT record at GoDaddy),
-# the same way as nashvillehigh.com (the owner's other site).
+# Forwarded by Forward Email to the owner's inbox (two MX records and one
+# encrypted forward-email TXT record at GoDaddy, set up December 11, 2026).
 contact_email: hello@neworleanshigh.com
 
 # Analytics. Mediavine Journey requires Google Analytics 4.
-ga4_id: ""      # create a "New Orleans High" GA4 property at launch
+ga4_id: "G-PD5CSD7BX4"
 cloudflare_beacon_token: "" # optional, cookie-free analytics
 
 # Display ads. Paste the network's site ID once approved.
@@ -44,8 +43,8 @@ ad_head_snippet: ""
 # from Nashville High's in the shared Stay22 and GetYourGuide accounts.
 campaign_prefix: nola_
 affiliate:
-  # Stay22 (affiliate ID: nashvillehigh, shared with Nashville High; add
-  # neworleanshigh.com as a site in the Stay22 dashboard before launch). {q} is the hotel's name; Stay22 sends
+  # Stay22 (affiliate ID: nashvillehigh, shared with Nashville High).
+  # {q} is the hotel's name; Stay22 sends
   # the reader to that hotel's page on Hotels.com, Booking.com or Expedia.
   hotels: "https://www.stay22.com/allez/roam?aid=nashvillehigh&campaign={page}&hotelname={q}&address={q}%2C+New+Orleans%2C+LA"
   # Tours: GetYourGuide (partner ID SSTNMFC). {q} is "New Orleans " plus the
