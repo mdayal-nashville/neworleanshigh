@@ -1,6 +1,9 @@
+{% import "_macros.html" as m with context %}
 <ul class="view-list">
 {% for e in items %}
   <li id="{{ e.slug }}">
+    {% set p = photo("experiences", e.slug) %}
+    {% if p %}{{ m.photo_figure(p, "in-card") }}{% endif %}
     <h3>{{ e.name }}</h3>
     <p class="muted small">{{ e.type | cap }}{% if e.operator %}, run by {{ e.operator }}{% endif %}{% if e.neighborhood_or_departure %}, from {{ e.neighborhood_or_departure }}{% endif %}</p>
     {% if e.summary %}<p>{{ e.summary }}</p>{% endif %}

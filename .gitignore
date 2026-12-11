@@ -6,3 +6,5 @@ static/og.png
 __pycache__/
 *.pyc
 .DS_Store
+static/photos/
+data/photos_meta.json

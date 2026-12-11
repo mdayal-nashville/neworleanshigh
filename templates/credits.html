@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block main %}
+{% call m.page_head("Photo credits", "Photos on this site are freely licensed images from Wikimedia Commons. Here is who took each one and how you may reuse it.", "views") %}{% endcall %}
+<div class="wrap article">
+  <div class="prose">
+    {% if credits %}
+    <ul class="credit-list">
+    {% for group, slug, p in credits %}
+      <li><img src="{{ url(p.src) }}" alt="" width="96" height="64" loading="lazy"><span>{{ p.alt }}.<br>{{ m.photo_credit(p) }}, via Wikimedia Commons.{% if p.license not in ("Public domain", "CC0") %} Resized for this site.{% endif %}</span></li>
+    {% endfor %}
+    </ul>
+    {% else %}
+    <p>No photos are published right now.</p>
+    {% endif %}
+    <p class="small muted">Illustrations of rooftops and towers are drawn for this site. We don't use venue photos unless the venue gives permission. If you took one of these photos and want the credit changed, email <a href="mailto:{{ config.contact_email }}">{{ config.contact_email }}</a>.</p>
+  </div>
+</div>
+{% endblock %}

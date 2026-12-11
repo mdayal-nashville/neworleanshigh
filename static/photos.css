@@ -1,0 +1,17 @@
+/* ---------- photos (freely licensed, credited under each one) */
+.card-art.has-photo img.photo, .detail-art.has-photo img.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.card-art.has-photo::after, .detail-art.has-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 38%, rgba(0,0,0,0) 70%, rgba(0,0,0,.55) 100%); pointer-events: none; }
+.card-art .floor, .detail-art .floor { z-index: 1; }
+.card-art .photo-credit, .detail-art .photo-credit { position: absolute; right: .5rem; bottom: .35rem; left: .5rem; z-index: 2; text-align: right; color: #fff; font-size: .68rem; line-height: 1.3; text-shadow: 0 1px 3px rgba(0,0,0,.9); }
+.card-art .photo-credit a, .detail-art .photo-credit a { color: #fff; }
+.photo-figure { margin: 0 0 1rem; }
+.photo-figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); }
+.photo-figure.in-card { margin: -1.25rem -1.35rem .9rem; }
+.photo-figure.in-card img { aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
+.photo-figure.in-card figcaption { padding: .3rem 1.35rem 0; }
+.photo-figure.wide img { aspect-ratio: 21 / 8; object-fit: cover; }
+.photo-figure figcaption { font-size: .72rem; color: var(--muted); margin-top: .3rem; }
+.photo-figure figcaption a { color: inherit; }
+.credit-list { list-style: none; padding: 0; }
+.credit-list li { display: flex; gap: .9rem; align-items: flex-start; margin: 0 0 1rem; font-size: .92rem; }
+.credit-list img { width: 96px; height: 64px; object-fit: cover; border-radius: 6px; flex: none; }

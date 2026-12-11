@@ -12,7 +12,8 @@
       <p class="where">{{ t.neighborhood }}{% if t.height_ft %}, {{ t.height_ft }} feet{% endif %}{% if t.status != "completed" %}, {{ t.status }}{% endif %}</p>
       <div class="actions"><a class="btn btn-ghost" href="{{ maps_link(t.name, t.address) }}" rel="noopener" target="_blank">See it on a map</a></div>
     </div>
-    <div class="detail-art">{{ tower_art(t, tall=True) }}{{ m.floor_badge(t.floors, "floors") }}</div>
+    {% set p = photo("towers", t.slug) %}
+    <div class="detail-art{{ ' has-photo' if p }}">{% if p %}{{ m.photo_img(p, eager=True) }}{% else %}{{ tower_art(t, tall=True) }}{% endif %}{{ m.floor_badge(t.floors, "floors") }}{% if p %}{{ m.photo_credit(p) }}{% endif %}</div>
   </div>
 </header>
 <div class="wrap">

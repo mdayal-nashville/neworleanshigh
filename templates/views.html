@@ -3,9 +3,13 @@
 {% block main %}
 {% call m.page_head("Free places to see the " ~ config.city.name ~ " skyline", "You don't need a bar tab for a good view. These parks, levees and the river ferry cost little or nothing.", "views") %}{% endcall %}
 <div class="wrap article">
+  {% set hero = photo("pages", "views") %}
+  {% if hero %}{{ m.photo_figure(hero, "wide") }}{% endif %}
   <ul class="view-list">
   {% for v in viewpoints %}
     <li id="{{ v.slug }}">
+      {% set p = photo("viewpoints", v.slug) %}
+      {% if p %}{{ m.photo_figure(p, "in-card") }}{% endif %}
       <h3>{{ v.name }}</h3>
       <p class="muted small">{{ v.neighborhood }}</p>
       {% if v.summary %}<p>{{ v.summary }}</p>{% endif %}
