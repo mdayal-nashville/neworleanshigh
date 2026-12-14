@@ -25,19 +25,19 @@
       "first visit"
     ],
     "website": "https://www.vueorleans.com",
-    "summary": "A paid observation attraction on top of the Four Seasons at the foot of Canal Street. An indoor deck with exhibits fills the 33rd floor, and an open-air deck with a café and bar sits on the 34th. The outdoor deck can close for weather; the indoor deck stays open. Tickets are timed; a standard ticket started at about $26 on Viator-powered booking sites in December 2026, and combo tickets add a drink on the 34th-floor deck.",
+    "summary": "A paid observation attraction on top of the Four Seasons at the foot of Canal Street. An indoor deck with exhibits fills the 33rd floor, and an open-air deck with a café sits on the 34th; the outdoor deck can close in bad weather. In December 2026 Viator listed it as open Thursday to Monday, 10 a.m. to 6 p.m., with standard, combo (adds a drink) and all-inclusive tickets.",
     "sources": [
-      "https://www.aaa.com/tripcanvas/attraction/vue-orleans-observation-deck-VA113906",
-      "https://tiqets.com/en/new-orleans-attractions-c80162/tickets-for-vue-orleans-admission-p1065392",
-      "https://ww1.aaa.com/tripcanvas/thing-to-do/vue-orleans-observation-deck-entry-ticket-392479P3"
+      "https://vueorleans.com/",
+      "https://www.viator.com/tours/New-Orleans/Vue-Orleans-Observation-Deck-and-Museum-Entry-Ticket/d675-392479P3",
+      "https://tiqets.com/en/new-orleans-attractions-c80162/tickets-for-vue-orleans-admission-p1065392"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-14"
   },
   {
     "name": "Bleu Perdu and Third Measure",
     "slug": "bleu-perdu-third-measure-fairmont",
-    "status": "opening",
-    "status_note": "The Fairmont opened on November 2, 2026, and said its 31st-floor rooftop venues would follow in early December. Check with the hotel that they are open before you go",
+    "status": "open",
+    "status_note": "New in late 2026. Fairmont's own pages now list Bleu Perdu as open daily, 11 a.m. to 9 p.m., and Third Measure Wednesday to Sunday, 5 p.m. to midnight; we haven't yet seen a news report confirming the opening, so check with the hotel before you go",
     "type": "hotel rooftop bar",
     "host_building": "Fairmont New Orleans (1010 Common St)",
     "neighborhood": "CBD",
@@ -48,23 +48,24 @@
       "Mississippi River"
     ],
     "winter": "partially covered",
-    "reservations": null,
+    "reservations": "accepted",
     "age_policy": null,
     "pool": "Rooftop pool for hotel guests only; Bleu Perdu is the lounge beside it",
-    "dress_code": null,
+    "dress_code": "Smart casual",
     "good_for": [
-      "cocktails",
-      "pool day"
+      "cocktails"
     ],
     "website": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/third-measure.bar.html",
-    "summary": "Two new lounges on the 31st floor of the former Bank of New Orleans tower; Fairmont bills its pool here as the highest rooftop pool in the city. Bleu Perdu is the larger, an enclosed bar beside a guests-only pool. Third Measure is a late-night cocktail bar developed with Neal Bodenheimer, who founded the cocktail bar Cure.",
+    "summary": "Two new lounges on the 31st floor of the former Bank of New Orleans tower. Bleu Perdu is the larger, an enclosed bar and bistro beside a guests-only pool with river and skyline views. Third Measure is a late-night cocktail bar developed with Neal Bodenheimer, who founded the cocktail bar Cure. Both ask for smart casual dress and take bookings on OpenTable.",
     "sources": [
+      "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/bleu-perdu.bar.html",
+      "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/third-measure.bar.html",
       "https://www.hotel-online.com/news/atop-historic-bank-building-fairmont-new-orleans-seeks-to-recreate-feel-of-oil-boom-era",
       "https://www.nrn.com/independent-restaurants/fairmont-new-orleans-is-now-open-with-two-restaurants-from-emeril-lagasse",
-      "https://www.luxurytraveladvisor.com/hotels/fairmont-new-orleans-returns-city-fairmonts-100th-hotel",
-      "https://joinpearl.co/blogs/fairmont-returns-to-new-orleans-on-november-2-with-emeril"
+      "https://www.luxurytraveladvisor.com/hotels/fairmont-new-orleans-returns-city-fairmonts-100th-hotel"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-14",
+    "needs_review": true
   },
   {
     "name": "Ingénue",
@@ -387,6 +388,37 @@
       "https://www.axios.com/local/new-orleans/2026/03/05/rooftop-bar-charles-julia-opens-this-spring"
     ],
     "last_verified": "2026-12-11"
+  },
+  {
+    "name": "Upstairs at The Warbler",
+    "slug": "upstairs-the-warbler",
+    "status": "open",
+    "status_note": "New in 2026: the hotel opened on October 21",
+    "type": "hotel rooftop bar",
+    "host_building": "The Warbler",
+    "neighborhood": "Garden District",
+    "address": "1923 St Charles Ave, New Orleans, LA 70130",
+    "floor_or_height": "Roof of the six-story hotel",
+    "views": [
+      "Garden District"
+    ],
+    "winter": null,
+    "reservations": "accepted",
+    "age_policy": null,
+    "pool": "Rooftop pool with daytime service; the hotel hasn't said whether non-guests can use it",
+    "dress_code": "Smart casual",
+    "good_for": [
+      "cocktails"
+    ],
+    "website": "https://www.thewarblerhotel.com/",
+    "summary": "The rooftop of a new 58-room boutique hotel on St. Charles Avenue, with a pool and lounge looking out over the avenue's live oaks. Small plates, frozen drinks and sherry cocktails; OpenTable lists it as open daily from 3 p.m. to 11 p.m.",
+    "sources": [
+      "https://www.hospitalitynet.org/announcement/41015289/new-orleans-newest-boutique-hotel-the-warbler-is-officially-open",
+      "https://www.opentable.ca/r/upstairs-at-the-warbler-new-orleans",
+      "https://canalstreetbeat.com/the-warbler-hotel-opens-in-garden-district/",
+      "https://www.axios.com/local/new-orleans/2025/11/17/warbler-hotel-st-charles-avenue-cureco-restaurant"
+    ],
+    "last_verified": "2026-12-14"
   },
   {
     "name": "The Rooftop Pool at The Roosevelt",

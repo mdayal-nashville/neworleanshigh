@@ -21,6 +21,6 @@ Before you book:
 
 ## Highest of all, but only for guests
 
-The new Fairmont's pool is on the 31st floor, and Fairmont bills it as the highest rooftop pool in the city; the Four Seasons has a fifth-floor saltwater pool. Both are for hotel guests only. See [hotels with rooftops]({{ url('/guides/hotels-with-rooftops/') }}) if you'd rather stay over.
+The new Fairmont's pool is on the 31st floor, far above any other hotel pool in our listings; the Four Seasons has a fifth-floor saltwater pool. Both are for hotel guests only. See [hotels with rooftops]({{ url('/guides/hotels-with-rooftops/') }}) if you'd rather stay over.
 
 *Sources: [ResortPass rooftop pools in New Orleans](https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop); [The Rooftop Guide's New Orleans rooftop pools](https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html); [Axios New Orleans](https://www.axios.com/local/new-orleans/2025/05/22/hotel-pools-day-pass-drop-in-new-orleans); each listing links its own sources.*
