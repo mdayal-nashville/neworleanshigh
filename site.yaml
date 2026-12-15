@@ -52,10 +52,9 @@ affiliate:
   # sites don't carry.
   tours: "https://www.getyourguide.com/s/?q={q}&partner_id=SSTNMFC&utm_medium=online_publisher&cmp={page}"
   # Viator (partner ID P00337302), used instead for experiences whose
-  # "platforms" include Viator. Leave empty until the owner finishes Viator's
-  # ID verification (unverified accounts don't earn), then set it to:
-  # https://www.viator.com/searchResults/all?text={q}&pid=P00337302&mcid=42383&medium=link&campaign={page}
-  tours_alt: ""
+  # "platforms" include Viator. The owner finished Viator's ID verification
+  # on December 15, 2026.
+  tours_alt: "https://www.viator.com/searchResults/all?text={q}&pid=P00337302&mcid=42383&medium=link&campaign={page}"
   pool_passes: "" # e.g. ResortPass partner link with {q}
 
 # Paid placements. Each sponsor renders as a clearly labeled block

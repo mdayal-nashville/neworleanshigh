@@ -6,13 +6,15 @@
     "rooftop_name": "Bleu Perdu and Third Measure (31st floor, with a guests-only pool)",
     "rooftop_type": "bar and pool",
     "open_to_public": null,
-    "access_note": "Opened November 2, 2026; the rooftop pool and lounges were scheduled for early December. The pool is for hotel guests.",
+    "access_note": "Opened November 2, 2026. Fairmont's dining pages now list Bleu Perdu, the poolside lounge, as open daily and Third Measure as open Wednesday to Sunday evenings. The pool is for hotel guests.",
     "website": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans.html",
     "sources": [
+      "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/bleu-perdu.bar.html",
+      "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/third-measure.bar.html",
       "https://www.hotel-online.com/news/atop-historic-bank-building-fairmont-new-orleans-seeks-to-recreate-feel-of-oil-boom-era",
-      "https://www.luxurytraveladvisor.com/hotels/fairmont-new-orleans-returns-city-fairmonts-100th-hotel"
+      "https://press.accor.com/fairmont-new-orleans-marks-a-grand-return-to-the-crescent-city-as-fairmonts-100th-hotel/?lang=eng"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-14"
   },
   {
     "name": "Four Seasons Hotel New Orleans",
@@ -21,13 +23,14 @@
     "rooftop_name": "Vue Orleans observation deck on the 33rd and 34th floors (separate paid ticket), plus a fifth-floor pool deck",
     "rooftop_type": "observation deck and pool",
     "open_to_public": null,
-    "access_note": "The fifth-floor saltwater pool is for hotel guests, per The Rooftop Guide. Vue Orleans is a separately ticketed attraction anyone can visit.",
-    "website": null,
+    "access_note": "The fifth-floor saltwater pool is for registered hotel guests; locals can book a spa-and-cabana package by phone. Vue Orleans is a separately ticketed attraction anyone can visit.",
+    "website": "https://www.fourseasons.com/neworleans/",
     "sources": [
+      "https://fourseasons.com/neworleans/services-and-amenities/pools",
       "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html",
-      "https://www.aaa.com/tripcanvas/attraction/vue-orleans-observation-deck-VA113906"
+      "https://www.viator.com/tours/New-Orleans/Vue-Orleans-Observation-Deck-and-Museum-Entry-Ticket/d675-392479P3"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-14"
   },
   {
     "name": "Virgin Hotels New Orleans",
@@ -58,6 +61,23 @@
       "https://www.frommers.com/destinations/new-orleans/hotels/pontchartrain-hotel"
     ],
     "last_verified": "2026-12-11"
+  },
+  {
+    "name": "The Warbler",
+    "slug": "the-warbler",
+    "neighborhood": "Garden District",
+    "rooftop_name": "Upstairs (rooftop pool and lounge)",
+    "rooftop_type": "bar and pool",
+    "open_to_public": true,
+    "access_note": "A 58-room boutique hotel that opened in October 2026. The rooftop bar is open to the public from mid-afternoon; the hotel hasn't said whether non-guests can use the pool.",
+    "website": "https://www.thewarblerhotel.com/",
+    "sources": [
+      "https://www.hospitalitynet.org/announcement/41015289/new-orleans-newest-boutique-hotel-the-warbler-is-officially-open",
+      "https://www.opentable.ca/r/upstairs-at-the-warbler-new-orleans",
+      "https://canalstreetbeat.com/the-warbler-hotel-opens-in-garden-district/",
+      "https://www.axios.com/local/new-orleans/2025/11/17/warbler-hotel-st-charles-avenue-cureco-restaurant"
+    ],
+    "last_verified": "2026-12-14"
   },
   {
     "name": "The Westin New Orleans",
@@ -139,12 +159,13 @@
     "rooftop_name": "Charles & Julia (rooftop terrace)",
     "rooftop_type": "bar",
     "open_to_public": true,
-    "access_note": "An all-suite hotel.",
+    "access_note": "An all-suite hotel. The rooftop terrace bar opens at 4 p.m. on weekdays and at noon on weekends.",
     "website": null,
     "sources": [
-      "https://wineindustryadvisor.com/2026/06/09/charles-julia-now-open-at-hotel-perle-in-new-orleans/"
+      "https://wineindustryadvisor.com/2026/06/09/charles-julia-now-open-at-hotel-perle-in-new-orleans/",
+      "https://www.neworleans.com/articles/post/charles-julia-set-to-open-spring-2026-at-hotel-perle/"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-14"
   },
   {
     "name": "The Roosevelt New Orleans",
@@ -168,12 +189,14 @@
     "rooftop_name": "Heated rooftop pool and Acqua Bella poolside bar",
     "rooftop_type": "pool",
     "open_to_public": true,
-    "access_note": "Non-guests buy day passes through ResortPass.",
-    "website": null,
+    "access_note": "The pool is heated and open year-round. Non-guests buy day passes through ResortPass ($40 when checked in December 2026).",
+    "website": "https://www.hotelmonteleone.com",
     "sources": [
+      "https://www.hotelmonteleone.com/our-hotel/amenities/",
+      "https://www.resortpass.com/hotels/hotel-monteleone?date=2026-12-31",
       "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-14"
   },
   {
     "name": "The Windsor Court",
