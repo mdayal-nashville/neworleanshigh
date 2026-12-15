@@ -118,7 +118,8 @@ Status as of December 11, 2026 (launched):
   with the page as the campaign; neworleanshigh.com is listed as a domain in
   the Stay22 dashboard) and GetYourGuide (`SSTNMFC`; the owner should add
   neworleanshigh.com under Your Account, which needs a fresh sign-in). Viator
-  (`P00337302`) waits on the same ID verification as Nashville.
+  (`P00337302`) passed ID verification on December 15, 2026, and
+  `affiliate.tours_alt` is set, so experiences listed on Viator link there.
 - Ingénue (Troubadour Hotel) is hidden as "unverified": The Rooftop Guide
   listed it as closed in March 2026 while OpenTable still shows it open.
   Confirm before relisting.
