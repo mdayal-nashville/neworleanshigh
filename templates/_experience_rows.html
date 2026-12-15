@@ -9,7 +9,7 @@
     {% if e.summary %}<p>{{ e.summary }}</p>{% endif %}
     {% if e.price_note %}<p class="small"><strong>Price:</strong> {{ e.price_note }}</p>{% endif %}
     {% set tour_kind = 'tours_alt' if ('Viator' in (e.platforms or []) and config.affiliate.tours_alt) else 'tours' %}
-    {% set tour = affiliate(tour_kind, config.city.name ~ ' ' ~ e.name) if e.tour_link is not sameas false else None %}
+    {% set tour = affiliate(tour_kind, e.name if config.city.name in e.name else config.city.name ~ ' ' ~ e.name) if e.tour_link is not sameas false else None %}
     {% set pass = affiliate('pool_passes', e.name) if 'pool' in (e.type or '') else None %}
     <p class="small">
       {% if pass %}<a class="btn btn-neon" href="{{ pass }}" rel="sponsored noopener" target="_blank">Check day-pass prices</a>{% elif tour %}{% set site = 'GetYourGuide' if 'getyourguide.' in tour else ('Viator' if 'viator.' in tour else None) %}<a class="btn btn-neon" href="{{ tour }}" rel="sponsored noopener" target="_blank">{% if site and site in (e.platforms or []) %}Check prices and dates on {{ site }}{% elif site %}See {{ config.city.name }} {{ e.type }}s on {{ site }}{% else %}Check prices and dates{% endif %}</a>{% endif %}
