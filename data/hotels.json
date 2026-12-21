@@ -60,7 +60,7 @@
       "https://thepontchartrainhotel.com/hot",
       "https://www.frommers.com/destinations/new-orleans/hotels/pontchartrain-hotel"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "The Warbler",
@@ -100,13 +100,14 @@
     "rooftop_name": "High Five (9th floor, with a heated pool)",
     "rooftop_type": "bar and pool",
     "open_to_public": true,
-    "access_note": "The building was the Ace Hotel New Orleans; non-guests buy pool access through ResortPass.",
+    "access_note": "The building was the Ace Hotel New Orleans; non-guests buy pool access through ResortPass, which listed the rooftop as closed for the season in December 2026.",
     "website": "https://www.hyatt.com/en-US/hotel/louisiana/the-barnett/msyjd",
     "sources": [
-      "https://www.axios.com/local/new-orleans/2025/05/22/hotel-pools-day-pass-drop-in-new-orleans",
-      "https://www.resortpass.com/hotels/high-five-pool-and-rooftop-bar?date=05-25-2025"
+      "https://www.hyatt.com/en-US/hotel/louisiana/the-barnett/msyjd/dining",
+      "https://www.resortpass.com/hotels/high-five-pool-and-rooftop-bar",
+      "https://www.axios.com/local/new-orleans/2025/05/22/hotel-pools-day-pass-drop-in-new-orleans"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "NOPSI Hotel",
@@ -115,13 +116,14 @@
     "rooftop_name": "Above the Grid (9th floor, with a pool)",
     "rooftop_type": "bar and pool",
     "open_to_public": true,
-    "access_note": null,
+    "access_note": "Open to the public; non-guests buy pool day passes or cabanas through ResortPass.",
     "website": "https://www.nopsihotel.com",
     "sources": [
       "https://www.nopsihotel.com/our-hotel/amenities/rooftop-pool",
-      "https://www.resortpass.com/hotels/nopsi-hotel?url=nopsi-hotel"
+      "https://www.resortpass.com/hotels/nopsi-hotel?date=2026-12-31",
+      "https://www.opentable.com/r/above-the-grid-new-orleans"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "The Higgins Hotel",
@@ -130,12 +132,13 @@
     "rooftop_name": "Rosie's on the Roof (9th floor)",
     "rooftop_type": "bar",
     "open_to_public": true,
-    "access_note": null,
+    "access_note": "Open to the public, first come, first served.",
     "website": "https://higginshotelnola.com",
     "sources": [
-      "https://higginshotelnola.com/new-orleans-restaurants/rosies-on-the-roof"
+      "https://higginshotelnola.com/new-orleans-restaurants/rosies-on-the-roof",
+      "https://www.hilton.com/en/hotels/msyrvqq-the-higgins-hotel-new-orleans/dining"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Omni Royal Orleans",
@@ -144,13 +147,15 @@
     "rooftop_name": "La Riviera (rooftop pool and bar)",
     "rooftop_type": "bar and pool",
     "open_to_public": true,
-    "access_note": "Guest-room renovations continue into early 2027, per reports on the rooftop reopening.",
+    "access_note": "Pool access is for hotel guests and ResortPass day-pass holders; the hotel says its full renovation debuts in early 2027.",
     "website": "https://www.omnihotels.com/hotels/new-orleans-royal-orleans",
     "sources": [
-      "https://deeparrival.com/news/omni-royal-orleans-la-riviera-rooftop-july-2026/",
+      "https://omnihotels.com/hotels/new-orleans-royal-orleans/dining/la-riviera",
+      "https://www.omnihotels.com/hotels/new-orleans-royal-orleans/wellness/pool",
+      "https://www.omnihotels.com/hotels/new-orleans-royal-orleans/renovation",
       "https://rggc.com/?p=9731"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Hotel Perle",
@@ -174,13 +179,13 @@
     "rooftop_name": "4th-floor rooftop pool",
     "rooftop_type": "pool",
     "open_to_public": true,
-    "access_note": "Seasonal; non-guests buy day passes through ResortPass.",
-    "website": null,
+    "access_note": "Non-guests buy day passes through ResortPass; the pool bar is seasonal (March to October).",
+    "website": "https://www.hilton.com/en/hotels/msyrhwa-the-roosevelt-new-orleans/",
     "sources": [
-      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
-      "https://www.therooftopguide.com/rooftop-bars-in-new-orleans/the-roosevelt-new-orleans.html"
+      "https://www.hilton.com/en/hotels/msyrhwa-the-roosevelt-new-orleans/things-to-do/",
+      "https://www.resortpass.com/hotels/the-roosevelt-hotel-new-orleans?date=2026-11-21"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "Hotel Monteleone",
@@ -219,11 +224,13 @@
     "rooftop_name": "Rooftop pool with cabanas",
     "rooftop_type": "pool",
     "open_to_public": true,
-    "access_note": "Non-guests buy day passes through ResortPass.",
-    "website": null,
+    "access_note": "Non-guests buy day passes through ResortPass; the hotel rents cabanas ($200) at the front desk.",
+    "website": "https://www.marriott.com/en-us/hotels/msymd-le-meridien-new-orleans/overview/",
     "sources": [
-      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop"
+      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
+      "https://www.marriott.com/en-us/hotels/msymd-le-meridien-new-orleans/overview/",
+      "https://www.resortpass.com/hotels/le-meridien-new-orleans?date=2026-11-21"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   }
 ]

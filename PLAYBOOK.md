@@ -120,9 +120,9 @@ Status as of December 11, 2026 (launched):
   neworleanshigh.com under Your Account, which needs a fresh sign-in). Viator
   (`P00337302`) passed ID verification on December 15, 2026, and
   `affiliate.tours_alt` is set, so experiences listed on Viator link there.
-- Ingénue (Troubadour Hotel) is hidden as "unverified": The Rooftop Guide
-  listed it as closed in March 2026 while OpenTable still shows it open.
-  Confirm before relisting.
+- Ingénue (Troubadour Hotel) is listed as "temporarily closed": on December
+  21, 2026 the hotel's own site said all its bars and restaurants were
+  temporarily closed. Re-check monthly and switch it to open or closed.
 - ResortPass (via Impact) matters more here than in Nashville: most rooftop
   pools in New Orleans sell day passes through it. It's the first new program
   to ask the owner about after launch.
