@@ -64,14 +64,14 @@
       "https://www.nrn.com/independent-restaurants/fairmont-new-orleans-is-now-open-with-two-restaurants-from-emeril-lagasse",
       "https://www.luxurytraveladvisor.com/hotels/fairmont-new-orleans-returns-city-fairmonts-100th-hotel"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "needs_review": true
   },
   {
     "name": "Ingénue",
     "slug": "ingenue-troubadour",
-    "status": "unverified",
-    "status_note": "The Rooftop Guide listed Ingénue as closed in March 2026, while other listings still show it open. Hidden until we can confirm.",
+    "status": "temporarily_closed",
+    "status_note": "The Troubadour's own site lists Ingénue as temporarily closed, along with all of the hotel's bars and restaurants, with no reopening date (checked December 21, 2026)",
     "type": "hotel rooftop bar",
     "host_building": "The Troubadour Hotel",
     "neighborhood": "CBD",
@@ -90,13 +90,13 @@
       "dancing",
       "groups"
     ],
-    "website": null,
-    "summary": "The Troubadour's 17th-floor terrace, which replaced the old Monkey Board, looks out over downtown in every direction. Local DJs and bands make weekends lively; weeknights are calmer. OpenTable lists it as open evenings from 5 p.m., until 11 p.m. most nights and 1 a.m. on Fridays and Saturdays.",
+    "website": "https://www.thetroubadour.com/bar",
+    "summary": "The Troubadour's 17th-floor terrace, which replaced the old Monkey Board, looks out over downtown in every direction. When open it was known for DJs and a lively weekend crowd. The hotel currently lists it as temporarily closed.",
     "sources": [
-      "https://therooftopguide.com/rooftop-bars-in-new-orleans/ingenue.html",
-      "https://www.opentable.ca/r/ingenue-new-orleans"
+      "https://www.thetroubadour.com/bar",
+      "https://therooftopguide.com/rooftop-bars-in-new-orleans/ingenue.html"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21"
   },
   {
     "name": "The Pool Club and Dreamboat",
@@ -200,7 +200,7 @@
     "name": "High Five",
     "slug": "high-five-barnett",
     "status": "open",
-    "status_note": "This is the rooftop that used to be Alto at the Ace Hotel; the building is now The Barnett",
+    "status_note": "This is the rooftop that used to be Alto at the Ace Hotel; the building is now The Barnett. In December 2026 ResortPass listed the rooftop as closed for the season, while the hotel's page still says open daily, weather permitting, so check before you go",
     "type": "hotel rooftop bar",
     "host_building": "The Barnett",
     "neighborhood": "Warehouse District",
@@ -224,7 +224,8 @@
       "https://www.resortpass.com/hotels/high-five-pool-and-rooftop-bar?date=05-25-2025",
       "https://www.resortpass.com/experiences/event-3235502?date=2026-11-21",
       "https://www.axios.com/local/new-orleans/2025/05/22/hotel-pools-day-pass-drop-in-new-orleans",
-      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop"
+      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
+      "https://www.resortpass.com/hotels/high-five-pool-and-rooftop-bar"
     ],
     "last_verified": "2026-12-11"
   },
@@ -284,7 +285,7 @@
       "dinner"
     ],
     "website": "https://higginshotelnola.com/new-orleans-restaurants/rosies-on-the-roof",
-    "summary": "The rooftop of the National WWII Museum's hotel, named for the women who built the war's ships and planes. It serves small plates, salads and burgers, with a retro room inside and a terrace outside. Seating is first come, first served.",
+    "summary": "The rooftop of the National WWII Museum's hotel, named for the women who built the war's ships and planes. It serves small plates, salads and burgers, with a retro room inside and a terrace outside. Seating is first come, first served; it opens at 4 p.m. Sunday to Thursday and 3 p.m. on Fridays and Saturdays.",
     "sources": [
       "https://higginshotelnola.com/new-orleans-restaurants/rosies-on-the-roof",
       "https://www.therooftopguide.com/rooftop-bars-in-new-orleans/rosies-on-the-roof.html",
@@ -424,7 +425,7 @@
     "name": "The Rooftop Pool at The Roosevelt",
     "slug": "roosevelt-rooftop-pool",
     "status": "seasonal",
-    "status_note": "Seasonal; The Rooftop Guide says it usually opens in March",
+    "status_note": "ResortPass lists the heated pool daily and the pool bar from March to October, but one version of the hotel's own page says the pool is closed until April, so check before booking a winter pass",
     "type": "rooftop pool",
     "host_building": "The Roosevelt New Orleans",
     "neighborhood": "CBD",
@@ -436,17 +437,19 @@
     "winter": null,
     "reservations": "required",
     "age_policy": null,
-    "pool": "Rooftop pool; ResortPass day passes from $65 and cabanas from $200, as listed in December 2026",
+    "pool": "Heated rooftop pool with a hot tub; ResortPass day passes from $65 and cabanas from $200, as listed in December 2026",
     "dress_code": null,
     "good_for": [
       "pool day"
     ],
-    "website": null,
+    "website": "https://www.hilton.com/en/hotels/msyrhwa-the-roosevelt-new-orleans/things-to-do/",
     "summary": "A pool terrace on the fourth floor of The Roosevelt, a hotel that dates to 1907. At this height the view is limited; people come for the pool and the scene.",
     "sources": [
       "https://www.therooftopguide.com/rooftop-bars-in-new-orleans/the-roosevelt-new-orleans.html",
       "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
-      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans"
+      "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_Orleans",
+      "https://www.hilton.com/en/hotels/msyrhwa-the-roosevelt-new-orleans/things-to-do/",
+      "https://www.resortpass.com/hotels/the-roosevelt-hotel-new-orleans?date=2026-11-21"
     ],
     "last_verified": "2026-12-11"
   },
@@ -530,11 +533,12 @@
     "good_for": [
       "pool day"
     ],
-    "website": null,
+    "website": "https://www.marriott.com/en-us/hotels/msymd-le-meridien-new-orleans/overview/",
     "summary": "A quieter downtown pool deck with sun beds and cabanas, sold to non-guests by the day.",
     "sources": [
       "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
-      "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html"
+      "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html",
+      "https://www.marriott.com/en-us/hotels/msymd-le-meridien-new-orleans/overview/"
     ],
     "last_verified": "2026-12-11"
   },
