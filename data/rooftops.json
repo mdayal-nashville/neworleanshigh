@@ -37,7 +37,7 @@
     "name": "Bleu Perdu and Third Measure",
     "slug": "bleu-perdu-third-measure-fairmont",
     "status": "open",
-    "status_note": "New in late 2026. Fairmont's own pages now list Bleu Perdu as open daily, 11 a.m. to 9 p.m., and Third Measure Wednesday to Sunday, 5 p.m. to midnight; we haven't yet seen a news report confirming the opening, so check with the hotel before you go",
+    "status_note": "New in late 2026. Fairmont's own pages list Bleu Perdu as open daily, 11 a.m. to 9 p.m., and Third Measure Wednesday to Sunday, 5 p.m. to midnight. A Travel + Leisure writer who stayed in December ate at Bleu Perdu; Third Measure was closed the night she tried it, so check with the hotel before you go",
     "type": "hotel rooftop bar",
     "host_building": "Fairmont New Orleans (1010 Common St)",
     "neighborhood": "CBD",
@@ -58,6 +58,7 @@
     "website": "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/third-measure.bar.html",
     "summary": "Two new lounges on the 31st floor of the former Bank of New Orleans tower. Bleu Perdu is the larger, an enclosed bar and bistro beside a guests-only pool with river and skyline views. Third Measure is a late-night cocktail bar developed with Neal Bodenheimer, who founded the cocktail bar Cure. Both ask for smart casual dress and take bookings on OpenTable.",
     "sources": [
+      "https://www.aol.com/articles/fairmont-orleans-back-now-2-003919000.html",
       "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/bleu-perdu.bar.html",
       "https://www.fairmont.com/en/hotels/new-orleans/fairmont-new-orleans/dining/third-measure.bar.html",
       "https://www.hotel-online.com/news/atop-historic-bank-building-fairmont-new-orleans-seeks-to-recreate-feel-of-oil-boom-era",
@@ -114,7 +115,7 @@
     "winter": "partially covered",
     "reservations": "accepted",
     "age_policy": "21+",
-    "pool": "Heated rooftop pool; non-guests buy a limited day pass (21 and over). Swimming ends at 8 p.m.",
+    "pool": "Heated rooftop pool, open 10 a.m. to 7 p.m.; non-guests 21 and over buy a limited day pass: $25 Monday to Thursday, $35 Friday to Sunday, or $10 on Mondays for Louisiana residents",
     "dress_code": null,
     "good_for": [
       "pool day",
@@ -123,12 +124,13 @@
     "website": "https://virginhotels.com/new-orleans/eat-drink/the-pool-club-1/",
     "summary": "Virgin's whole 13th floor: a heated pool deck with music and cocktails, plus Dreamboat, a fireside lounge you can reserve. The bar opens at 10 a.m. daily and stays open until 10 p.m., or midnight on Fridays and Saturdays. Non-guests must be 21 or older.",
     "sources": [
+      "https://virginhotels.com/new-orleans/the-hotel/faqs/",
       "https://virginhotels.com/new-orleans/eat-drink/the-pool-club-1/",
       "https://virginhotels.com/new-orleans/eat-drink/the-pool-club/make-a-reservation",
       "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
       "https://www.resortpass.com/experiences/the-pool-club-day-pass-3226562"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Hot Tin",
@@ -139,7 +141,7 @@
     "host_building": "The Pontchartrain Hotel",
     "neighborhood": "Garden District",
     "address": "2031 St Charles Ave, New Orleans, LA 70130",
-    "floor_or_height": "11th floor",
+    "floor_or_height": "top floor (number not confirmed)",
     "views": [
       "skyline",
       "Mississippi River",
@@ -155,14 +157,16 @@
       "date night"
     ],
     "website": "https://thepontchartrainhotel.com/hot",
-    "summary": "A former penthouse on top of the Pontchartrain on St. Charles Avenue, done up as a 1940s artist's loft, with indoor and outdoor seating. It looks back at downtown and the river across a 270-degree view, from a side of town with few other hotel rooftops. Entry is first come, first served and 21 and over.",
+    "summary": "A former penthouse on top of the Pontchartrain on St. Charles Avenue, done up as a 1940s artist's loft, with indoor and outdoor seating. It looks back at downtown and the river across a 270-degree view, from a side of town with few other hotel rooftops. Entry is first come, first served and 21 and over; it opens at 2 p.m. daily and stays open until midnight, or 2 a.m. on Fridays and Saturdays.",
     "sources": [
       "https://thepontchartrainhotel.com/hot",
+      "https://www.therooftopguide.com/rooftop-bars-in-new-orleans/hot-tin",
+      "https://www.opentable.com/r/hot-tin-new-orleans",
       "https://www.frommers.com/destinations/new-orleans/hotels/pontchartrain-hotel",
       "https://wwoz.org/node/243131",
       "https://fodors.fodors.com/world/north-america/usa/louisiana/new-orleans/hotels/nightlife-list/the-5-best-nola-hotel-rooftops"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Observatory Eleven",
@@ -187,14 +191,14 @@
       "cocktails",
       "rainy day"
     ],
-    "website": "https://www.marriott.com/en-us/dining/restaurant-bar/msywi-the-westin-new-orleans/6653951-observatory-eleven.mi",
+    "website": "https://www.marriott.com/en-us/hotels/msywi-the-westin-new-orleans/dining/",
     "summary": "Not open-air: a circular cocktail bar behind floor-to-ceiling windows on the Westin's 11th floor, at the edge of the French Quarter. That makes it a good pick when it rains, and the river view is one of the closest in town.",
     "sources": [
-      "https://www.marriott.com/en-us/dining/restaurant-bar/msywi-the-westin-new-orleans/6653951-observatory-eleven.mi",
+      "https://www.marriott.com/en-us/hotels/msywi-the-westin-new-orleans/dining/",
       "https://www.hospitalitynet.org/announcement/41004341.html",
-      "https://www.therooftopguide.com/rooftop-bars-in-new-orleans/observatory-eleven.html"
+      "https://www.therooftopguide.com/rooftop-bars-in-new-orleans/observatory-eleven"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "High Five",
@@ -251,14 +255,14 @@
       "cocktails"
     ],
     "website": "https://www.nopsihotel.com/dining/above-the-grid",
-    "summary": "The pool and bar on top of the NOPSI Hotel, the former headquarters of the city's power company. The hotel calls it a year-round spot for guests, visitors and locals. ResortPass lists the pool from 7 a.m. to 7 p.m. and the bar until 10 p.m., or midnight on Fridays and Saturdays.",
+    "summary": "The pool and bar on top of the NOPSI Hotel, the former headquarters of the city's power company. The hotel calls it a year-round spot for guests, visitors and locals. ResortPass lists the pool from 9 a.m. to 6 p.m. and the bar from 11 a.m. until 10 p.m., or midnight on Fridays and Saturdays; day passes start at $35.",
     "sources": [
       "https://www.nopsihotel.com/our-hotel/amenities/rooftop-pool",
-      "https://www.resortpass.com/hotels/nopsi-hotel?date=2026-11-21",
+      "https://www.resortpass.com/hotels/nopsi-hotel?url=nopsi-hotel",
       "https://therooftopguide.com/rooftop-bars-in-new-orleans/nopsi-hotel.html",
       "https://www.myneworleans.com/raising-the-bar-4/"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Rosie's on the Roof",
@@ -372,7 +376,7 @@
       "skyline"
     ],
     "winter": "partially covered",
-    "reservations": null,
+    "reservations": "accepted",
     "age_policy": null,
     "pool": null,
     "dress_code": null,
@@ -380,14 +384,16 @@
       "cocktails",
       "date night"
     ],
-    "website": null,
-    "summary": "A cocktail bar on two levels from the team behind Tujague's: an intimate lounge downstairs and a garden-style rooftop terrace up top, both built around a made-up New Orleans love story.",
+    "website": "https://www.charlesandjulia.com/",
+    "summary": "A cocktail bar on two levels from the team behind Tujague's: an intimate lounge downstairs and a garden-style rooftop terrace up top, both built around a made-up New Orleans love story. The Terrace Bar opens at 4 p.m. on weekdays and at noon on weekends, closing at 10 p.m. (11 p.m. on Fridays and Saturdays); tables are booked through Resy.",
     "sources": [
+      "https://www.charlesandjulia.com/",
+      "https://design-milk.com/charles-julia-hotel-perle-new-orleans/",
       "https://www.neworleans.com/articles/post/charles-julia-to-open-friday-may-8-2026-at-hotel-perle-in-new-orleans/",
       "https://canalstreetbeat.com/?p=7824",
       "https://www.axios.com/local/new-orleans/2026/03/05/rooftop-bar-charles-julia-opens-this-spring"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Upstairs at The Warbler",
@@ -458,7 +464,7 @@
     "type": "rooftop pool",
     "host_building": "Hotel Monteleone",
     "neighborhood": "French Quarter",
-    "address": null,
+    "address": "214 Royal St, New Orleans, LA 70130",
     "floor_or_height": "top floor (number not confirmed)",
     "views": [
       "French Quarter"
@@ -466,18 +472,20 @@
     "winter": null,
     "reservations": "required",
     "age_policy": null,
-    "pool": "Heated, open year-round; ResortPass day passes from $40, as listed in December 2026",
+    "pool": "Heated, open year-round, 6 a.m. to 10 p.m. for hotel guests; ResortPass day passes from $40 (sunrise to sunset), as listed in December 2026",
     "dress_code": null,
     "good_for": [
       "pool day"
     ],
-    "website": null,
-    "summary": "A heated pool on the roof of the French Quarter's Hotel Monteleone, open all year, with a poolside bar called Acqua Bella.",
+    "website": "https://www.hotelmonteleone.com/dine-drink/acqua-bella",
+    "summary": "A heated pool on the roof of the French Quarter's Hotel Monteleone, open all year, with a poolside bar called Acqua Bella that serves daily from 11 a.m. to 7 p.m. Non-guests get in with a ResortPass day pass; a reserved lounger is adults only.",
     "sources": [
+      "https://www.hotelmonteleone.com/dine-drink/acqua-bella",
+      "https://www.resortpass.com/hotels/hotel-monteleone?date=2026-10-25",
       "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html",
       "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Windsor Court rooftop pool",
@@ -487,27 +495,28 @@
     "type": "rooftop pool",
     "host_building": "The Windsor Court",
     "neighborhood": "CBD",
-    "address": null,
-    "floor_or_height": null,
+    "address": "300 Gravier St, New Orleans, LA 70130",
+    "floor_or_height": "4th floor",
     "views": [
       "skyline"
     ],
     "winter": null,
     "reservations": "required",
     "age_policy": "all ages",
-    "pool": "65-foot saltwater pool, heated year-round; ResortPass day passes from $60 for adults, as listed in December 2026",
+    "pool": "65-foot saltwater pool on the fourth-floor terrace, heated year-round, open 6 a.m. to 10 p.m.; ResortPass day passes from $60 and cabanas from $100, as listed in December 2026",
     "dress_code": null,
     "good_for": [
       "pool day"
     ],
-    "website": null,
-    "summary": "A long saltwater pool at the Windsor Court, sold to non-guests by the day. Axios lists it as kid-friendly, with cheaper passes for children.",
+    "website": "https://thewindsorcourt.com/amenities/",
+    "summary": "A long saltwater pool on the Windsor Court's fourth-floor terrace, sold to non-guests by the day. Axios lists it as kid-friendly, with cheaper passes for children. The pool bar is closed for the season, but in-room dining serves the pool deck.",
     "sources": [
+      "https://thewindsorcourt.com/amenities/",
+      "https://www.resortpass.com/hotels/the-windsor-court?date=2026-12-08",
       "https://www.axios.com/local/new-orleans/2025/05/22/hotel-pools-day-pass-drop-in-new-orleans",
-      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop",
       "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Le Méridien rooftop pool",
@@ -546,7 +555,7 @@
     "type": "rooftop pool",
     "host_building": "Holiday Inn New Orleans-Downtown Superdome",
     "neighborhood": "CBD",
-    "address": null,
+    "address": "330 Loyola Ave, New Orleans, LA 70112",
     "floor_or_height": "4th floor",
     "views": [
       "skyline"
@@ -554,17 +563,18 @@
     "winter": null,
     "reservations": null,
     "age_policy": "all ages",
-    "pool": "Heated; day pass $25 to $40, free for kids 5 and under, per The Rooftop Guide",
+    "pool": "Heated, open daily 7 a.m. to 10 p.m.; day pass $25 to $40, free for kids 5 and under, per The Rooftop Guide",
     "dress_code": null,
     "good_for": [
       "pool day",
       "families"
     ],
-    "website": null,
+    "website": "https://www.ihg.com/holidayinn/hotels/us/en/new-orleans/msydt/hoteldetail/amenities",
     "summary": "The budget pick: a heated fourth-floor pool near the Superdome where small children swim free with a paying adult.",
     "sources": [
+      "https://www.ihg.com/holidayinn/hotels/us/en/new-orleans/msydt/hoteldetail/amenities",
       "https://www.therooftopguide.com/new-orleans/rooftop-pools-new-orleans.html"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   }
 ]
