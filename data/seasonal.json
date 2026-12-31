@@ -3,19 +3,21 @@
     "date": "2026-12-31",
     "day_of_week": "Thursday",
     "rings_in": 2027,
-    "event_name": "New Year's Eve on the riverfront",
+    "event_name": "New Orleans Eve",
     "host": "French Quarter Festivals, Inc., with New Orleans & Company",
     "location": "Goldring Woldenberg Riverfront Park, on the river at the French Quarter",
     "time": "9 p.m. to midnight",
-    "headliner": "Cupid (of the \"Cupid Shuffle\") with the Dance Party Express",
+    "headliner": "Cupid & the Dance Party Express, Erica Falls and DJ Arie Spins, with journalist Don Lemon opening the concert",
     "admission": "Free",
-    "fireworks": "The Crescent City Countdown fireworks over the Mississippi at midnight",
+    "fireworks": "The Crescent City Countdown Club fireworks over the Mississippi at midnight",
     "sugar_bowl": "The 93rd Allstate Sugar Bowl, a College Football Playoff semifinal, is January 15, 2027, at Caesars Superdome",
     "sources": [
-      "https://www.neworleans.com/articles/post/celebrate-the-holidays-new-orleans-style-with-100-hotel-deals-rveillon-dining-nye-fireworks/",
+      "https://www.neworleans.com/articles/post/french-quarter-festivals-inc-to-ring-in-2027-with-new-orleans-eve-celebration/",
+      "https://www.axios.com/local/new-orleans/2026/12/18/new-years-ball-drop-change-holiday-events",
       "https://www.neworleans.com/events/holidays-seasonal/new-years-eve/"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-21",
+    "countdown": "A digital countdown clock replaces the fleur-de-lis drop, which the city has retired"
   },
   "mardi_gras_2027": {
     "date": "2027-02-09",
