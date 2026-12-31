@@ -22,9 +22,48 @@
   "mardi_gras_2027": {
     "date": "2027-02-09",
     "season_starts": "2027-01-06",
-    "sources": [
-      "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/future-mardi-gras-dates"
+    "route_status": "Tentative: the City of New Orleans had not published its official 2027 routes as of December 28, 2026",
+    "main_route": "from Napoleon Avenue and Tchoupitoulas Street onto St. Charles Avenue toward downtown, with a final turn onto Canal Street toward the river",
+    "endymion": "rolls through Mid-City, then heads downtown to Canal Street",
+    "big_nights": [
+      {
+        "date": "2027-02-04",
+        "day": "Thursday",
+        "parades": "Chaos, Babylon and Muses"
+      },
+      {
+        "date": "2027-02-05",
+        "day": "Friday",
+        "parades": "Hermes, d'Etat and Morpheus"
+      },
+      {
+        "date": "2027-02-06",
+        "day": "Saturday",
+        "parades": "Iris, Tucks and Endymion"
+      },
+      {
+        "date": "2027-02-07",
+        "day": "Sunday",
+        "parades": "Okeanos, Mid-City, Thoth and Bacchus"
+      },
+      {
+        "date": "2027-02-08",
+        "day": "Lundi Gras (Monday)",
+        "parades": "Proteus and Orpheus"
+      },
+      {
+        "date": "2027-02-09",
+        "day": "Mardi Gras (Tuesday)",
+        "parades": "Zulu, Rex, Elks-Orleans and Crescent City"
+      }
     ],
-    "last_verified": "2026-12-11"
+    "sources": [
+      "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/future-mardi-gras-dates",
+      "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/mardi-gras-parade-schedule/",
+      "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/the-ultimate-mardi-gras-survival-guide/",
+      "https://www.neworleans.com/events/holidays-seasonal/mardi-gras/hotels-on-the-mardi-gras-parade-route-in-new-orleans/",
+      "https://ready.nola.gov/mardi-gras/"
+    ],
+    "last_verified": "2026-12-28"
   }
 }

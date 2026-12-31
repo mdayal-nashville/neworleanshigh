@@ -39,19 +39,20 @@
     "rooftop_name": "The Pool Club and Dreamboat (13th floor)",
     "rooftop_type": "bar and pool",
     "open_to_public": true,
-    "access_note": "Non-guests 21 and over can use the bar and buy a pool day pass. You must be 21 to book a room.",
+    "access_note": "Non-guests 21 and over can use the bar and buy a limited pool day pass ($25 Monday to Thursday, $35 Friday to Sunday). You must be 21 to book a room.",
     "website": "https://virginhotels.com/new-orleans/",
     "sources": [
       "https://virginhotels.com/new-orleans/the-hotel/faqs/",
-      "https://virginhotels.com/new-orleans/eat-drink/the-pool-club-1/"
+      "https://virginhotels.com/new-orleans/eat-drink/the-pool-club-1/",
+      "https://virginhotels.com/new-orleans/eat-drink/the-pool-club/make-a-reservation"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "The Pontchartrain Hotel",
     "slug": "the-pontchartrain-hotel",
     "neighborhood": "Garden District",
-    "rooftop_name": "Hot Tin (11th floor)",
+    "rooftop_name": "Hot Tin (top floor)",
     "rooftop_type": "bar",
     "open_to_public": true,
     "access_note": "Hot Tin is 21 and over, first come, first served.",
@@ -86,12 +87,13 @@
     "rooftop_name": "Observatory Eleven (11th-floor glassed-in lounge)",
     "rooftop_type": "lounge",
     "open_to_public": true,
-    "access_note": null,
+    "access_note": "Observatory Eleven is open to the public every day, 11 a.m. to 11:30 p.m., per Marriott.",
     "website": "https://www.marriott.com/en-us/hotels/msywi-the-westin-new-orleans/overview/",
     "sources": [
+      "https://www.marriott.com/en-us/hotels/msywi-the-westin-new-orleans/dining/",
       "https://www.hospitalitynet.org/announcement/41004341.html"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "The Barnett",
@@ -207,15 +209,16 @@
     "name": "The Windsor Court",
     "slug": "the-windsor-court",
     "neighborhood": "CBD",
-    "rooftop_name": "65-foot saltwater pool",
+    "rooftop_name": "65-foot saltwater pool (4th-floor terrace)",
     "rooftop_type": "pool",
     "open_to_public": true,
-    "access_note": "Non-guests buy day passes through ResortPass.",
-    "website": null,
+    "access_note": "Heated year-round and open 6 a.m. to 10 p.m.; the pool bar is closed for the season. Non-guests buy day passes or cabanas through ResortPass.",
+    "website": "https://thewindsorcourt.com",
     "sources": [
-      "https://www.resortpass.com/s/us/la/new-orleans/pool/rooftop"
+      "https://thewindsorcourt.com/amenities/",
+      "https://www.resortpass.com/hotels/the-windsor-court?date=2026-12-08"
     ],
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-28"
   },
   {
     "name": "Le Méridien New Orleans",
